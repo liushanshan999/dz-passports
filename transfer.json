@@ -1,0 +1,220 @@
+{
+  "summary": {
+    "balls": 5,
+    "growth_steps": 38,
+    "vector_lists": 336,
+    "projections": 7812,
+    "strict_decreases": 6687,
+    "tight_positive_bounds": 802,
+    "strict_without_pair_gain": 4127,
+    "short_list_examples": 8
+  },
+  "balls": [
+    {
+      "p": 211,
+      "e": 3,
+      "degree": 1,
+      "sizes": [
+        1,
+        7,
+        19,
+        37,
+        61,
+        91,
+        127,
+        169,
+        199,
+        211
+      ]
+    },
+    {
+      "p": 401,
+      "e": 4,
+      "degree": 1,
+      "sizes": [
+        1,
+        9,
+        25,
+        49,
+        81,
+        121,
+        169,
+        225,
+        289,
+        361,
+        401
+      ]
+    },
+    {
+      "p": 1009,
+      "e": 7,
+      "degree": 1,
+      "sizes": [
+        1,
+        43,
+        477,
+        1009
+      ]
+    },
+    {
+      "p": 11,
+      "e": 3,
+      "degree": 2,
+      "sizes": [
+        1,
+        7,
+        19,
+        37,
+        61,
+        91,
+        115,
+        121
+      ]
+    },
+    {
+      "p": 19,
+      "e": 4,
+      "degree": 2,
+      "sizes": [
+        1,
+        9,
+        25,
+        49,
+        81,
+        121,
+        169,
+        225,
+        289,
+        361
+      ]
+    }
+  ],
+  "projection_cases": [
+    {
+      "e": 3,
+      "p": 13,
+      "lists": 84,
+      "projections": 987,
+      "strict_decreases": 857,
+      "tight_positive_bounds": 24,
+      "strict_without_pair_gain": 385
+    },
+    {
+      "e": 4,
+      "p": 17,
+      "lists": 84,
+      "projections": 1323,
+      "strict_decreases": 1153,
+      "tight_positive_bounds": 72,
+      "strict_without_pair_gain": 626
+    },
+    {
+      "e": 5,
+      "p": 31,
+      "lists": 84,
+      "projections": 2499,
+      "strict_decreases": 2044,
+      "tight_positive_bounds": 304,
+      "strict_without_pair_gain": 1310
+    },
+    {
+      "e": 6,
+      "p": 37,
+      "lists": 84,
+      "projections": 3003,
+      "strict_decreases": 2633,
+      "tight_positive_bounds": 402,
+      "strict_without_pair_gain": 1806
+    }
+  ],
+  "examples": [
+    {
+      "p": 113,
+      "e": 28,
+      "m": 28,
+      "triple_reference": 9,
+      "triple_other": 0,
+      "minimum": 1386,
+      "value": 1485,
+      "predicted_limit": "7/4",
+      "scaled_log_ratio_diagnostic": 1.931800402
+    },
+    {
+      "p": 1009,
+      "e": 252,
+      "m": 252,
+      "triple_reference": 68,
+      "triple_other": 0,
+      "minimum": 125364,
+      "value": 126253,
+      "predicted_limit": "7/4",
+      "scaled_log_ratio_diagnostic": 1.780713801
+    },
+    {
+      "p": 10009,
+      "e": 2502,
+      "m": 2502,
+      "triple_reference": 626,
+      "triple_other": 0,
+      "minimum": 12503748,
+      "value": 12512503,
+      "predicted_limit": "7/4",
+      "scaled_log_ratio_diagnostic": 1.751262481
+    },
+    {
+      "p": 100049,
+      "e": 25012,
+      "m": 25012,
+      "triple_reference": 6333,
+      "triple_other": 0,
+      "minimum": 1251037554,
+      "value": 1251125253,
+      "predicted_limit": "7/4",
+      "scaled_log_ratio_diagnostic": 1.753305087
+    },
+    {
+      "p": 113,
+      "e": 32,
+      "m": 16,
+      "triple_reference": 0,
+      "triple_other": 2,
+      "minimum": 1860,
+      "value": 1949,
+      "predicted_limit": "11/7",
+      "scaled_log_ratio_diagnostic": 1.49567785
+    },
+    {
+      "p": 1009,
+      "e": 288,
+      "m": 144,
+      "triple_reference": 20,
+      "triple_other": 1,
+      "minimum": 164124,
+      "value": 165023,
+      "predicted_limit": "11/7",
+      "scaled_log_ratio_diagnostic": 1.57323411
+    },
+    {
+      "p": 10039,
+      "e": 2868,
+      "m": 1434,
+      "triple_reference": 194,
+      "triple_other": 1,
+      "minimum": 16433256,
+      "value": 16442243,
+      "predicted_limit": "11/7",
+      "scaled_log_ratio_diagnostic": 1.568019797
+    },
+    {
+      "p": 100003,
+      "e": 28572,
+      "m": 14286,
+      "triple_reference": 2102,
+      "triple_other": 1,
+      "minimum": 1632542736,
+      "value": 1632632651,
+      "predicted_limit": "11/7",
+      "scaled_log_ratio_diagnostic": 1.573606974
+    }
+  ]
+}

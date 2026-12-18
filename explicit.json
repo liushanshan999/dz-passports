@@ -1,0 +1,5351 @@
+{
+  "summary": {
+    "parameters": 70,
+    "lists": 785,
+    "one_pair_losses": 60,
+    "mixed": 305,
+    "second_differences": 160
+  },
+  "checks": [
+    {
+      "e": 2502,
+      "p": 10009,
+      "r": 2,
+      "reference": "++",
+      "generic": "2501",
+      "cases": [
+        {
+          "word": "++",
+          "count": "2500",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "2500",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+x",
+          "count": "2501",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "2500",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 2502,
+      "p": 10009,
+      "r": 3,
+      "reference": "+++",
+      "generic": "12512503",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "12503748",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "12503748",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++x",
+          "count": "12510002",
+          "deficit": 2,
+          "background": "12520008/125237642527"
+        },
+        {
+          "word": "xxx",
+          "count": "12503748",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 2502,
+      "p": 10009,
+      "r": 4,
+      "reference": "++++",
+      "generic": "93906335015",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "93809359992",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "93809359992",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++s",
+          "count": "93846901254",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++x",
+          "count": "93865666254",
+          "deficit": 3,
+          "background": "37560024/187868980045"
+        },
+        {
+          "word": "++ss",
+          "count": "93859425004",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "93881305004",
+          "deficit": 4,
+          "background": "43845068016/187981701433027"
+        },
+        {
+          "word": "++xy",
+          "count": "93881305004",
+          "deficit": 4,
+          "background": "43845068016/187981701433027"
+        },
+        {
+          "word": "++xz",
+          "count": "93893808752",
+          "deficit": 5,
+          "background": "43845068016/187981701433027"
+        },
+        {
+          "word": "+xyz",
+          "count": "93893808752",
+          "deficit": 5,
+          "background": "43845068016/187981701433027"
+        },
+        {
+          "word": "xxxx",
+          "count": "93809359992",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 2509,
+      "p": 10037,
+      "r": 2,
+      "reference": "+-",
+      "generic": "2508",
+      "cases": [
+        {
+          "word": "++",
+          "count": "2508",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "2507",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "--",
+          "count": "2508",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "-x",
+          "count": "2508",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "2508",
+          "deficit": 1,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 2509,
+      "p": 10037,
+      "r": 3,
+      "reference": "++-",
+      "generic": "12582636",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "12581448",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "12576344",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+--",
+          "count": "12576344",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-x",
+          "count": "12580128",
+          "deficit": 1,
+          "background": "6295081/63145958766"
+        },
+        {
+          "word": "---",
+          "count": "12581448",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "xxx",
+          "count": "12581448",
+          "deficit": 2,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 2509,
+      "p": 10037,
+      "r": 4,
+      "reference": "++--",
+      "generic": "94696918536",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "94675562256",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "94637154612",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++--",
+          "count": "94624354176",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++ss",
+          "count": "94674668088",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "94696918536",
+          "deficit": 4,
+          "background": "36845109093/158412161890972"
+        },
+        {
+          "word": "+---",
+          "count": "94637154612",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+--s",
+          "count": "94649790972",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--x",
+          "count": "94668553056",
+          "deficit": 2,
+          "background": "6295081/31575077116"
+        },
+        {
+          "word": "----",
+          "count": "94675562256",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "--xx",
+          "count": "94696918536",
+          "deficit": 4,
+          "background": "36845109093/158412161890972"
+        },
+        {
+          "word": "--xy",
+          "count": "94684335900",
+          "deficit": 3,
+          "background": "36845109093/158412161890972"
+        },
+        {
+          "word": "--xz",
+          "count": "94696918536",
+          "deficit": 4,
+          "background": "36845109093/158412161890972"
+        },
+        {
+          "word": "-xyz",
+          "count": "94684327056",
+          "deficit": 3,
+          "background": "36845109093/158412161890972"
+        },
+        {
+          "word": "xxxx",
+          "count": "94675562256",
+          "deficit": 4,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3758,
+      "p": 22549,
+      "r": 2,
+      "reference": "++",
+      "generic": "3757",
+      "cases": [
+        {
+          "word": "++",
+          "count": "3756",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "3756",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+x",
+          "count": "3757",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "3756",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3758,
+      "p": 22549,
+      "r": 3,
+      "reference": "+++",
+      "generic": "28233855",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "28221312",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "28221312",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++x",
+          "count": "28230098",
+          "deficit": 2,
+          "background": "28245128/636645196395"
+        },
+        {
+          "word": "xxx",
+          "count": "28221312",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3758,
+      "p": 22549,
+      "r": 4,
+      "reference": "++++",
+      "generic": "318280247415",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "318077627112",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "318077627112",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++s",
+          "count": "318161835852",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++x",
+          "count": "318190766946",
+          "deficit": 3,
+          "background": "84735384/955010152889"
+        },
+        {
+          "word": "++ss",
+          "count": "318190556204",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "318223772188",
+          "deficit": 4,
+          "background": "742903356656/7176901298960835"
+        },
+        {
+          "word": "++xy",
+          "count": "318223772188",
+          "deficit": 4,
+          "background": "742903356656/7176901298960835"
+        },
+        {
+          "word": "++xz",
+          "count": "318251994716",
+          "deficit": 5,
+          "background": "742903356656/7176901298960835"
+        },
+        {
+          "word": "+xyz",
+          "count": "318251994716",
+          "deficit": 5,
+          "background": "742903356656/7176901298960835"
+        },
+        {
+          "word": "xxxx",
+          "count": "318077627112",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3758,
+      "p": 22549,
+      "r": 5,
+      "reference": "+++++",
+      "generic": "4784070398894865",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "4780051731011760",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "4780051731011760",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++s",
+          "count": "4781317182544608",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++x",
+          "count": "4781964126362904",
+          "deficit": 4,
+          "background": "169470768/1273375109383"
+        },
+        {
+          "word": "+++xx",
+          "count": "4782761288611452",
+          "deficit": 6,
+          "background": "530641219736/3189804649004415"
+        },
+        {
+          "word": "+++xy",
+          "count": "4782761288611452",
+          "deficit": 6,
+          "background": "530641219736/3189804649004415"
+        },
+        {
+          "word": "+++xz",
+          "count": "4783079375801928",
+          "deficit": 7,
+          "background": "530641219736/3189804649004415"
+        },
+        {
+          "word": "++sss",
+          "count": "4781964674476392",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "4782761288611452",
+          "deficit": 6,
+          "background": "530641219736/3189804649004415"
+        },
+        {
+          "word": "++xyz",
+          "count": "4783433531351880",
+          "deficit": 8,
+          "background": "6247741419553408/35958667808226770295"
+        },
+        {
+          "word": "xxxxx",
+          "count": "4780051731011760",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3758,
+      "p": 22549,
+      "r": 6,
+      "reference": "++++++",
+      "generic": "89887898724835618485",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "89793315591748019280",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "89793315591748019280",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++s",
+          "count": "89817086745252739200",
+          "deficit": 5,
+          "background": "0"
+        },
+        {
+          "word": "+++++x",
+          "count": "89833225499856864480",
+          "deficit": 5,
+          "background": "282451280/1591740065877"
+        },
+        {
+          "word": "++++xx",
+          "count": "89852392143465969360",
+          "deficit": 8,
+          "background": "919774348192/3987308865021885"
+        },
+        {
+          "word": "++++xy",
+          "count": "89852392143465969360",
+          "deficit": 8,
+          "background": "919774348192/3987308865021885"
+        },
+        {
+          "word": "++++xz",
+          "count": "89857172286136679760",
+          "deficit": 9,
+          "background": "919774348192/3987308865021885"
+        },
+        {
+          "word": "+++sss",
+          "count": "89836355602593865116",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "89858383804750852152",
+          "deficit": 9,
+          "background": "164840802661626274496/675627409448772787072755"
+        },
+        {
+          "word": "+++xyz",
+          "count": "89868351980614374804",
+          "deficit": 11,
+          "background": "11166085075576856/44948932835391709605"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "89793315591748019280",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3755,
+      "p": 22531,
+      "r": 2,
+      "reference": "+-",
+      "generic": "3754",
+      "cases": [
+        {
+          "word": "++",
+          "count": "3754",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "3753",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "--",
+          "count": "3754",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "-x",
+          "count": "3754",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "3754",
+          "deficit": 1,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3755,
+      "p": 22531,
+      "r": 3,
+      "reference": "++-",
+      "generic": "28188786",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "28187562",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "28180014",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+--",
+          "count": "28180014",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-x",
+          "count": "28185032",
+          "deficit": 1,
+          "background": "14100025/317560768683"
+        },
+        {
+          "word": "---",
+          "count": "28187562",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "xxx",
+          "count": "28187562",
+          "deficit": 2,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3755,
+      "p": 22531,
+      "r": 4,
+      "reference": "++--",
+      "generic": "317518485504",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "317486012040",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "317400993084",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++--",
+          "count": "317372664400",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++ss",
+          "count": "317485103916",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "317518485504",
+          "deficit": 4,
+          "background": "370562757025/3577004498445312"
+        },
+        {
+          "word": "+---",
+          "count": "317400993084",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+--s",
+          "count": "317429310268",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--x",
+          "count": "317457362876",
+          "deficit": 2,
+          "background": "42300075/476362298368"
+        },
+        {
+          "word": "----",
+          "count": "317486012040",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "--xx",
+          "count": "317518485504",
+          "deficit": 4,
+          "background": "370562757025/3577004498445312"
+        },
+        {
+          "word": "--xy",
+          "count": "317490296718",
+          "deficit": 3,
+          "background": "370562757025/3577004498445312"
+        },
+        {
+          "word": "--xz",
+          "count": "317518485504",
+          "deficit": 4,
+          "background": "370562757025/3577004498445312"
+        },
+        {
+          "word": "-xyz",
+          "count": "317490285418",
+          "deficit": 3,
+          "background": "370562757025/3577004498445312"
+        },
+        {
+          "word": "xxxx",
+          "count": "317486012040",
+          "deficit": 4,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3755,
+      "p": 22531,
+      "r": 5,
+      "reference": "+++--",
+      "generic": "4768810133784576",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "4767988789172160",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "4766712010200144",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++--",
+          "count": "4766073830874780",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++---",
+          "count": "4766073830874780",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++--s",
+          "count": "4766708503562880",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++--x",
+          "count": "4767344687680140",
+          "deficit": 2,
+          "background": "84600150/635163828053"
+        },
+        {
+          "word": "++sss",
+          "count": "4767978216940056",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "4768775630710512",
+          "deficit": 6,
+          "background": "264685669300/1589815061616659"
+        },
+        {
+          "word": "+----",
+          "count": "4766712010200144",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--xx",
+          "count": "4768139466188064",
+          "deficit": 4,
+          "background": "264685669300/1589815061616659"
+        },
+        {
+          "word": "+--xy",
+          "count": "4767821886277008",
+          "deficit": 3,
+          "background": "264685669300/1589815061616659"
+        },
+        {
+          "word": "+--xz",
+          "count": "4768139466188064",
+          "deficit": 4,
+          "background": "264685669300/1589815061616659"
+        },
+        {
+          "word": "-----",
+          "count": "4767988789172160",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "--xyz",
+          "count": "4768492450252248",
+          "deficit": 5,
+          "background": "1556953454050875/8953838427025023488"
+        },
+        {
+          "word": "xxxxx",
+          "count": "4767988789172160",
+          "deficit": 6,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 3755,
+      "p": 22531,
+      "r": 6,
+      "reference": "+++---",
+      "generic": "89529641451671629824",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "89507163612156030720",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "89483195629260126720",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++--",
+          "count": "89468819279702524512",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++---",
+          "count": "89464027902833495232",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++sss",
+          "count": "89506818014465179332",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "89528864031401996736",
+          "deficit": 9,
+          "background": "41045962477736879675/168099362628967790963712"
+        },
+        {
+          "word": "++----",
+          "count": "89468819279702524512",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++---s",
+          "count": "89478361410816148584",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "++---x",
+          "count": "89494248892636558560",
+          "deficit": 3,
+          "background": "70500125/396982678869"
+        },
+        {
+          "word": "+-----",
+          "count": "89483195629260126720",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+---xx",
+          "count": "89513344999475909604",
+          "deficit": 6,
+          "background": "76464435575/331215881736369"
+        },
+        {
+          "word": "+---xy",
+          "count": "89508575023956675828",
+          "deficit": 5,
+          "background": "76464435575/331215881736369"
+        },
+        {
+          "word": "+---xz",
+          "count": "89513344999475909604",
+          "deficit": 6,
+          "background": "76464435575/331215881736369"
+        },
+        {
+          "word": "------",
+          "count": "89507163612156030720",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "---xyz",
+          "count": "89524480851123379680",
+          "deficit": 8,
+          "background": "309179722290025/1243605230626153472"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "89507163612156030720",
+          "deficit": 9,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5016,
+      "p": 40129,
+      "r": 2,
+      "reference": "++",
+      "generic": "5015",
+      "cases": [
+        {
+          "word": "++",
+          "count": "5014",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "5014",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+x",
+          "count": "5015",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "5014",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5016,
+      "p": 40129,
+      "r": 3,
+      "reference": "+++",
+      "generic": "50305465",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "50289192",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "50289192",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++x",
+          "count": "50300450",
+          "deficit": 2,
+          "background": "50320512/2018708004985"
+        },
+        {
+          "word": "xxx",
+          "count": "50289192",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5016,
+      "p": 40129,
+      "r": 4,
+      "reference": "++++",
+      "generic": "756946331855",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "756601015440",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "756601015440",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++s",
+          "count": "756750328626",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++x",
+          "count": "756789257040",
+          "deficit": 3,
+          "background": "150961536/3028162630945"
+        },
+        {
+          "word": "++ss",
+          "count": "756800824284",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "756845710892",
+          "deficit": 4,
+          "background": "1766652535296/30375499351009295"
+        },
+        {
+          "word": "++xy",
+          "count": "756845710892",
+          "deficit": 4,
+          "background": "1766652535296/30375499351009295"
+        },
+        {
+          "word": "++xz",
+          "count": "756896002646",
+          "deficit": 5,
+          "background": "1766652535296/30375499351009295"
+        },
+        {
+          "word": "+xyz",
+          "count": "756896002646",
+          "deficit": 5,
+          "background": "1766652535296/30375499351009295"
+        },
+        {
+          "word": "xxxx",
+          "count": "756601015440",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5016,
+      "p": 40129,
+      "r": 5,
+      "reference": "+++++",
+      "generic": "15186614256006865",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "15177576468705240",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "15177576468705240",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++s",
+          "count": "15180571663735368",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++x",
+          "count": "15181731020563200",
+          "deficit": 4,
+          "background": "301923072/4037617256905"
+        },
+        {
+          "word": "+++xx",
+          "count": "15183524576968896",
+          "deficit": 6,
+          "background": "3785662438272/40501338704014055"
+        },
+        {
+          "word": "+++xy",
+          "count": "15183524576968896",
+          "deficit": 6,
+          "background": "3785662438272/40501338704014055"
+        },
+        {
+          "word": "+++xz",
+          "count": "15184281209151648",
+          "deficit": 7,
+          "background": "3785662438272/40501338704014055"
+        },
+        {
+          "word": "++sss",
+          "count": "15182091519791004",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "15183524576968896",
+          "deficit": 6,
+          "background": "3785662438272/40501338704014055"
+        },
+        {
+          "word": "++xyz",
+          "count": "15185099852790236",
+          "deficit": 8,
+          "background": "59494259463876864/609423643479299485585"
+        },
+        {
+          "word": "xxxxx",
+          "count": "15177576468705240",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5016,
+      "p": 40129,
+      "r": 6,
+      "reference": "++++++",
+      "generic": "380865098926396167335",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "380583640792730118960",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "380583640792730118960",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++s",
+          "count": "380658745649533764960",
+          "deficit": 5,
+          "background": "0"
+        },
+        {
+          "word": "+++++x",
+          "count": "380697306972040933560",
+          "deficit": 5,
+          "background": "100641024/1009414376573"
+        },
+        {
+          "word": "++++xx",
+          "count": "380754125698018320480",
+          "deficit": 8,
+          "background": "1312358952960/10125435611403763"
+        },
+        {
+          "word": "++++xy",
+          "count": "380754125698018320480",
+          "deficit": 8,
+          "background": "1312358952960/10125435611403763"
+        },
+        {
+          "word": "++++xz",
+          "count": "380769303805955178000",
+          "deficit": 9,
+          "background": "1312358952960/10125435611403763"
+        },
+        {
+          "word": "+++sss",
+          "count": "380719335214752582060",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "380772118886577886800",
+          "deficit": 9,
+          "background": "419039830873819660032/3056747110963470359797243"
+        },
+        {
+          "word": "+++xyz",
+          "count": "380803410877618748760",
+          "deficit": 11,
+          "background": "21265903218307968/152357429644792421861"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "380583640792730118960",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5016,
+      "p": 40129,
+      "r": 7,
+      "reference": "+++++++",
+      "generic": "11462135152189892655946825",
+      "cases": [
+        {
+          "word": "+++++++",
+          "count": "11451968136957153375919440",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++-",
+          "count": "11451968136957153375919440",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++s",
+          "count": "11454228066219487944364080",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++++x",
+          "count": "11455673969931113040246000",
+          "deficit": 6,
+          "background": "150961536/1211305301765"
+        },
+        {
+          "word": "+++++xx",
+          "count": "11457668897563606774371120",
+          "deficit": 10,
+          "background": "2019009902976/12150603482004715"
+        },
+        {
+          "word": "+++++xy",
+          "count": "11457668897563606774371120",
+          "deficit": 10,
+          "background": "2019009902976/12150603482004715"
+        },
+        {
+          "word": "+++++xz",
+          "count": "11458049492630858101772040",
+          "deficit": 11,
+          "background": "2019009902976/12150603482004715"
+        },
+        {
+          "word": "++++xyz",
+          "count": "11459379924743719973478912",
+          "deficit": 14,
+          "background": "33417718116317568/182830130593724946605"
+        },
+        {
+          "word": "+++ssss",
+          "count": "11456508418979070540750912",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++xxxx",
+          "count": "11458599898538803517051904",
+          "deficit": 12,
+          "background": "12776384111446695168/70541489925538891321643"
+        },
+        {
+          "word": "xxxxxxx",
+          "count": "11451968136957153375919440",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5016,
+      "p": 40129,
+      "r": 8,
+      "reference": "++++++++",
+      "generic": "402447027328539321042948972575",
+      "cases": [
+        {
+          "word": "++++++++",
+          "count": "402029063389394634945997244160",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++-",
+          "count": "402029063389394634945997244160",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++s",
+          "count": "402108399313096461159588019200",
+          "deficit": 7,
+          "background": "0"
+        },
+        {
+          "word": "+++++++x",
+          "count": "402169184439155048551509241200",
+          "deficit": 7,
+          "background": "1056730752/7065981134785"
+        },
+        {
+          "word": "++++++xx",
+          "count": "402247802720187019926574195680",
+          "deficit": 12,
+          "background": "14385426688512/70878856763028335"
+        },
+        {
+          "word": "++++++xy",
+          "count": "402247802720187019926574195680",
+          "deficit": 12,
+          "background": "14385426688512/70878856763028335"
+        },
+        {
+          "word": "++++++xz",
+          "count": "402259254984526493947577349600",
+          "deficit": 13,
+          "background": "14385426688512/70878856763028335"
+        },
+        {
+          "word": "+++++xyz",
+          "count": "402314542408101200969371953360",
+          "deficit": 17,
+          "background": "241771482934020864/1066514157713287356745"
+        },
+        {
+          "word": "++++ssss",
+          "count": "402211091759443390278020464128",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxx",
+          "count": "402305172673222868344176424320",
+          "deficit": 16,
+          "background": "749075716713862059833555785728/3229959351933390882826499864092435"
+        },
+        {
+          "word": "xxxxxxxx",
+          "count": "402029063389394634945997244160",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5019,
+      "p": 40153,
+      "r": 2,
+      "reference": "+-",
+      "generic": "5018",
+      "cases": [
+        {
+          "word": "++",
+          "count": "5018",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "5017",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "--",
+          "count": "5018",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "-x",
+          "count": "5018",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "5018",
+          "deficit": 1,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5019,
+      "p": 40153,
+      "r": 3,
+      "reference": "++-",
+      "generic": "50365666",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "50364306",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "50354364",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+--",
+          "count": "50354364",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-x",
+          "count": "50360648",
+          "deficit": 1,
+          "background": "25190361/1011166293449"
+        },
+        {
+          "word": "---",
+          "count": "50364306",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "xxx",
+          "count": "50364306",
+          "deficit": 2,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5019,
+      "p": 40153,
+      "r": 4,
+      "reference": "++--",
+      "generic": "758305467296",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "758259259440",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "758109605016",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++--",
+          "count": "758059708496",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++ss",
+          "count": "758261324076",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "758305467296",
+          "deficit": 4,
+          "background": "884912191569/15224119714168144"
+        },
+        {
+          "word": "+---",
+          "count": "758109605016",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+--s",
+          "count": "758160759096",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--x",
+          "count": "758198383176",
+          "deficit": 2,
+          "background": "75571083/1516799812112"
+        },
+        {
+          "word": "----",
+          "count": "758259259440",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "--xx",
+          "count": "758305467296",
+          "deficit": 4,
+          "background": "884912191569/15224119714168144"
+        },
+        {
+          "word": "--xy",
+          "count": "758255101630",
+          "deficit": 3,
+          "background": "884912191569/15224119714168144"
+        },
+        {
+          "word": "--xz",
+          "count": "758305467296",
+          "deficit": 4,
+          "background": "884912191569/15224119714168144"
+        },
+        {
+          "word": "-xyz",
+          "count": "758255087796",
+          "deficit": 3,
+          "background": "884912191569/15224119714168144"
+        },
+        {
+          "word": "xxxx",
+          "count": "758259259440",
+          "deficit": 4,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5019,
+      "p": 40153,
+      "r": 5,
+      "reference": "+++--",
+      "generic": "15222982255967200",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "15221443556111040",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "15218439415040160",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++--",
+          "count": "15216937320239064",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++---",
+          "count": "15216937320239064",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++--s",
+          "count": "15218465001318396",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++--x",
+          "count": "15219599267886364",
+          "deficit": 2,
+          "background": "151142166/2022433330775"
+        },
+        {
+          "word": "++sss",
+          "count": "15221493090754992",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "15222913758661440",
+          "deficit": 6,
+          "background": "1896229614636/20299163340988675"
+        },
+        {
+          "word": "+----",
+          "count": "15218439415040160",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--xx",
+          "count": "15221401882099452",
+          "deficit": 4,
+          "background": "1896229614636/20299163340988675"
+        },
+        {
+          "word": "+--xy",
+          "count": "15220643481771792",
+          "deficit": 3,
+          "background": "1896229614636/20299163340988675"
+        },
+        {
+          "word": "+--xz",
+          "count": "15221401882099452",
+          "deficit": 4,
+          "background": "1896229614636/20299163340988675"
+        },
+        {
+          "word": "-----",
+          "count": "15221443556111040",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "--xyz",
+          "count": "15222223682245612",
+          "deficit": 5,
+          "background": "14909181193252521/152812101630962745400"
+        },
+        {
+          "word": "xxxxx",
+          "count": "15221443556111040",
+          "deficit": 6,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5019,
+      "p": 40153,
+      "r": 6,
+      "reference": "+++---",
+      "generic": "382005516731240916800",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "381949667871525309600",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "381874286185502731920",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++--",
+          "count": "381829059664269213600",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++---",
+          "count": "381813984571277871828",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++sss",
+          "count": "381951075948893416872",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "382003453917572604480",
+          "deficit": 9,
+          "background": "525368127150252900297/3834666878327379133067600"
+        },
+        {
+          "word": "++----",
+          "count": "381829059664269213600",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++---s",
+          "count": "381859853234648098392",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "++---x",
+          "count": "381897852835159428456",
+          "deficit": 3,
+          "background": "125951805/1264033424719"
+        },
+        {
+          "word": "+-----",
+          "count": "381874286185502731920",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+---xx",
+          "count": "381954985418307128724",
+          "deficit": 6,
+          "background": "1643393961279/12687103483904603"
+        },
+        {
+          "word": "+---xy",
+          "count": "381939760329625946520",
+          "deficit": 5,
+          "background": "1643393961279/12687103483904603"
+        },
+        {
+          "word": "+---xz",
+          "count": "381954985418307128724",
+          "deficit": 6,
+          "background": "1643393961279/12687103483904603"
+        },
+        {
+          "word": "------",
+          "count": "381949667871525309600",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "---xyz",
+          "count": "381989255787637317696",
+          "deficit": 8,
+          "background": "26646033443834763/191017030053667702768"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "381949667871525309600",
+          "deficit": 9,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5019,
+      "p": 40153,
+      "r": 7,
+      "reference": "++++---",
+      "generic": "11503332125327857727598400",
+      "cases": [
+        {
+          "word": "+++++++",
+          "count": "11501083570861971042989760",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "++++++-",
+          "count": "11498813730692971093460160",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+++++--",
+          "count": "11497300641069375722797920",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++++---",
+          "count": "11496544137392606510810256",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++----",
+          "count": "11496544137392606510810256",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++---s",
+          "count": "11497698290403670766471136",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++---x",
+          "count": "11499128911100080443177504",
+          "deficit": 3,
+          "background": "377855415/3033700368101"
+        },
+        {
+          "word": "+++ssss",
+          "count": "11501132383876185614888352",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++xxxx",
+          "count": "11503214258413942432736064",
+          "deficit": 12,
+          "background": "260297345882708132481/1438023956501523883363196"
+        },
+        {
+          "word": "++-----",
+          "count": "11497300641069375722797920",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++---xx",
+          "count": "11500755318384441463359408",
+          "deficit": 6,
+          "background": "5056587115335/30449250594629737"
+        },
+        {
+          "word": "++---xy",
+          "count": "11500373244881851850696352",
+          "deficit": 5,
+          "background": "5056587115335/30449250594629737"
+        },
+        {
+          "word": "++---xz",
+          "count": "11500755318384441463359408",
+          "deficit": 6,
+          "background": "5056587115335/30449250594629737"
+        },
+        {
+          "word": "+------",
+          "count": "11498813730692971093460160",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+---xyz",
+          "count": "11501711106274434924877344",
+          "deficit": 8,
+          "background": "20936087864939079/114610979238186330068"
+        },
+        {
+          "word": "-------",
+          "count": "11501083570861971042989760",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxx",
+          "count": "11501083570861971042989760",
+          "deficit": 12,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 5019,
+      "p": 40153,
+      "r": 8,
+      "reference": "++++----",
+      "generic": "404135064227018297685986988800",
+      "cases": [
+        {
+          "word": "++++++++",
+          "count": "404034719025876138642353304960",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "+++++++-",
+          "count": "403954979633554981830004215360",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "++++++--",
+          "count": "403898029302928042243749957120",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++++---",
+          "count": "403863861655564300049373753120",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++++----",
+          "count": "403852472864919411532028623296",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++ssss",
+          "count": "404036611539747890430613058496",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxx",
+          "count": "404130331604826434868432523776",
+          "deficit": 16,
+          "background": "235067993635244709361706318349/1014202202119216606686589722580400"
+        },
+        {
+          "word": "+++-----",
+          "count": "403863861655564300049373753120",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++----s",
+          "count": "403898710443184610703387804096",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++----x",
+          "count": "403959041692473432756493820736",
+          "deficit": 4,
+          "background": "528997581/3539333886764"
+        },
+        {
+          "word": "++------",
+          "count": "403898029302928042243749957120",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++----xx",
+          "count": "404026709395073914665168194880",
+          "deficit": 8,
+          "background": "7205627192967/35524294221450268"
+        },
+        {
+          "word": "++----xy",
+          "count": "404015203150376866909720217712",
+          "deficit": 7,
+          "background": "7205627192967/35524294221450268"
+        },
+        {
+          "word": "++----xz",
+          "count": "404026709395073914665168194880",
+          "deficit": 8,
+          "background": "7205627192967/35524294221450268"
+        },
+        {
+          "word": "+-------",
+          "count": "403954979633554981830004215360",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+----xyz",
+          "count": "404070836723355462177239400960",
+          "deficit": 11,
+          "background": "30293804025691353/133713443449538808752"
+        },
+        {
+          "word": "--------",
+          "count": "404034719025876138642353304960",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxx",
+          "count": "404034719025876138642353304960",
+          "deficit": 16,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 2,
+      "reference": "++",
+      "generic": "6257",
+      "cases": [
+        {
+          "word": "++",
+          "count": "6256",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "6256",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+x",
+          "count": "6257",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "6256",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 3,
+      "reference": "+++",
+      "generic": "78306355",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "78286368",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "78286368",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++x",
+          "count": "78300098",
+          "deficit": 2,
+          "background": "78325128/4900490002255"
+        },
+        {
+          "word": "xxx",
+          "count": "78286368",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 4,
+      "reference": "++++",
+      "generic": "1470045202415",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "1469521414800",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "1469521414800",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++s",
+          "count": "1469754824796",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++x",
+          "count": "1469802674838",
+          "deficit": 3,
+          "background": "234975384/7350930788041"
+        },
+        {
+          "word": "++ss",
+          "count": "1469832747128",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "1469888577188",
+          "deficit": 4,
+          "background": "3430797256656/91996898812333115"
+        },
+        {
+          "word": "++xy",
+          "count": "1469888577188",
+          "deficit": 4,
+          "background": "3430797256656/91996898812333115"
+        },
+        {
+          "word": "++xz",
+          "count": "1469966867384",
+          "deficit": 5,
+          "background": "3430797256656/91996898812333115"
+        },
+        {
+          "word": "+xyz",
+          "count": "1469966867384",
+          "deficit": 5,
+          "background": "3430797256656/91996898812333115"
+        },
+        {
+          "word": "xxxx",
+          "count": "1469521414800",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 5,
+      "reference": "+++++",
+      "generic": "36796701461649865",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "36779725917337200",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "36779725917337200",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++s",
+          "count": "36785567703276384",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++x",
+          "count": "36787353289704264",
+          "deficit": 4,
+          "background": "469950768/9801371573827"
+        },
+        {
+          "word": "+++xx",
+          "count": "36790725889555524",
+          "deficit": 6,
+          "background": "7351674839208/122664165246444905"
+        },
+        {
+          "word": "+++xy",
+          "count": "36790725889555524",
+          "deficit": 6,
+          "background": "7351674839208/122664165246444905"
+        },
+        {
+          "word": "+++xz",
+          "count": "36792195473025816",
+          "deficit": 7,
+          "background": "7351674839208/122664165246444905"
+        },
+        {
+          "word": "++sss",
+          "count": "36788493215658156",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "36790725889555524",
+          "deficit": 6,
+          "background": "7351674839208/122664165246444905"
+        },
+        {
+          "word": "++xyz",
+          "count": "36793760605457552",
+          "deficit": 8,
+          "background": "144146347035040224/2302774374171510201565"
+        },
+        {
+          "word": "xxxxx",
+          "count": "36779725917337200",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 6,
+      "reference": "++++++",
+      "generic": "1151331992033562625985",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "1150676258492630172960",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "1150676258492630172960",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++s",
+          "count": "1150859020763208737400",
+          "deficit": 5,
+          "background": "0"
+        },
+        {
+          "word": "+++++x",
+          "count": "1150933279579378650600",
+          "deficit": 5,
+          "background": "783251280/12251812359613"
+        },
+        {
+          "word": "++++xx",
+          "count": "1151065423149710391312",
+          "deficit": 8,
+          "background": "12742871724576/153331431680556695"
+        },
+        {
+          "word": "++++xy",
+          "count": "1151065423149710391312",
+          "deficit": 8,
+          "background": "12742871724576/153331431680556695"
+        },
+        {
+          "word": "++++xz",
+          "count": "1151102204286944762568",
+          "deficit": 9,
+          "background": "12742871724576/153331431680556695"
+        },
+        {
+          "word": "+++sss",
+          "count": "1151005372396388563536",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "1151107634737919813184",
+          "deficit": 9,
+          "background": "6333394721284181563488/72051507393452382696767285"
+        },
+        {
+          "word": "+++xyz",
+          "count": "1151182995524312845572",
+          "deficit": 11,
+          "background": "257621996721230568/2878490966939090835235"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "1150676258492630172960",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 7,
+      "reference": "+++++++",
+      "generic": "43229062304884175917858795",
+      "cases": [
+        {
+          "word": "+++++++",
+          "count": "43199649083330007609937680",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++-",
+          "count": "43199649083330007609937680",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++s",
+          "count": "43206510457304519285896560",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++++x",
+          "count": "43209988989008670418594320",
+          "deficit": 6,
+          "background": "1174876920/14702253145399"
+        },
+        {
+          "word": "+++++xx",
+          "count": "43215731676853276463516160",
+          "deficit": 10,
+          "background": "3920877582552/36799739622933697"
+        },
+        {
+          "word": "+++++xy",
+          "count": "43215731676853276463516160",
+          "deficit": 10,
+          "background": "3920877582552/36799739622933697"
+        },
+        {
+          "word": "+++++xz",
+          "count": "43216882393582411449260520",
+          "deficit": 11,
+          "background": "3920877582552/36799739622933697"
+        },
+        {
+          "word": "++++xyz",
+          "count": "43220788754766814061784960",
+          "deficit": 14,
+          "background": "80966661191554824/690841511941334293781"
+        },
+        {
+          "word": "+++ssss",
+          "count": "43213378996989078247131840",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++xxxx",
+          "count": "43218442168212588470334720",
+          "deficit": 12,
+          "background": "2510337566293570731312/21615740067132408718113709"
+        },
+        {
+          "word": "xxxxxxx",
+          "count": "43199649083330007609937680",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 8,
+      "reference": "++++++++",
+      "generic": "1893649074265451326081804514975",
+      "cases": [
+        {
+          "word": "++++++++",
+          "count": "1892146400116978292774608383360",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++-",
+          "count": "1892146400116978292774608383360",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++s",
+          "count": "1892446927331658347891484739440",
+          "deficit": 7,
+          "background": "0"
+        },
+        {
+          "word": "+++++++x",
+          "count": "1892629538373100934071283683680",
+          "deficit": 7,
+          "background": "1644827688/17152693931185"
+        },
+        {
+          "word": "++++++xx",
+          "count": "1892909845736599659118179379200",
+          "deficit": 12,
+          "background": "5587244680752/42933192909756055"
+        },
+        {
+          "word": "++++++xy",
+          "count": "1892909845736599659118179379200",
+          "deficit": 12,
+          "background": "5587244680752/42933192909756055"
+        },
+        {
+          "word": "++++++xz",
+          "count": "1892953046789878891458229118640",
+          "deficit": 13,
+          "background": "5587244680752/42933192909756055"
+        },
+        {
+          "word": "+++++xyz",
+          "count": "1893154346967239857170968069760",
+          "deficit": 17,
+          "background": "117156054948934176/805984830494850420515"
+        },
+        {
+          "word": "++++ssss",
+          "count": "1892833644002204232587655721152",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxx",
+          "count": "1893117411895292054540133810048",
+          "deficit": 16,
+          "background": "704904474952666566690145621056/4740258108664248377501016334066019"
+        },
+        {
+          "word": "xxxxxxxx",
+          "count": "1892146400116978292774608383360",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 9,
+      "reference": "+++++++++",
+      "generic": "94801753604951289737633379433193425",
+      "cases": [
+        {
+          "word": "+++++++++",
+          "count": "94715612311036323411337055522912640",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++++-",
+          "count": "94715612311036323411337055522912640",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++++s",
+          "count": "94730655824881680105017790698309760",
+          "deficit": 8,
+          "background": "0"
+        },
+        {
+          "word": "++++++++x",
+          "count": "94741311167093428382176898103048960",
+          "deficit": 8,
+          "background": "2193103584/19603134716971"
+        },
+        {
+          "word": "+++++++xx",
+          "count": "94756612333741385257095901353914400",
+          "deficit": 14,
+          "background": "37738378197576/245333230982892065"
+        },
+        {
+          "word": "+++++++xy",
+          "count": "94756612333741385257095901353914400",
+          "deficit": 14,
+          "background": "37738378197576/245333230982892065"
+        },
+        {
+          "word": "+++++++xz",
+          "count": "94758504537321621373856002243201440",
+          "deficit": 15,
+          "background": "37738378197576/245333230982892065"
+        },
+        {
+          "word": "++++++xyz",
+          "count": "94769841191969962159714009226354400",
+          "deficit": 20,
+          "background": "800462903081920848/4605640745241832736245"
+        },
+        {
+          "word": "++++sssss",
+          "count": "94753241507328928187239898448356160",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxxx",
+          "count": "94770536874402618555890830481779200",
+          "deficit": 20,
+          "background": "6872318552306831802470233573968/37922519366879457081215983369929865"
+        },
+        {
+          "word": "xxxxxxxxx",
+          "count": "94715612311036323411337055522912640",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6258,
+      "p": 62581,
+      "r": 10,
+      "reference": "++++++++++",
+      "generic": "5339329564784461589313249563056886889425",
+      "cases": [
+        {
+          "word": "++++++++++",
+          "count": "5333853972504799011866480859970943942400",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++-",
+          "count": "5333853972504799011866480859970943942400",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++s",
+          "count": "5334701137083524074834369557523298880000",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++x",
+          "count": "5335386468183854180245656486502476174720",
+          "deficit": 9,
+          "background": "2819704608/22053575502757"
+        },
+        {
+          "word": "++++++++xx",
+          "count": "5336313239793643813067033166809845386240",
+          "deficit": 16,
+          "background": "2882991311424/16235323377470815"
+        },
+        {
+          "word": "++++++++xy",
+          "count": "5336313239793643813067033166809845386240",
+          "deficit": 16,
+          "background": "2882991311424/16235323377470815"
+        },
+        {
+          "word": "++++++++xz",
+          "count": "5336407958078876245944098126565200544000",
+          "deficit": 17,
+          "background": "2882991311424/16235323377470815"
+        },
+        {
+          "word": "+++++++xyz",
+          "count": "5337107891380866351199493924700203587680",
+          "deficit": 23,
+          "background": "1048881190969524024/5181357338009413369915"
+        },
+        {
+          "word": "+++++sssss",
+          "count": "5336208414395640228456822511926051292800",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "+++++xxxxx",
+          "count": "5337376097505932815391437598301604732800",
+          "deficit": 25,
+          "background": "14524147551513872741651665000680559043808/66828116698755278144162494181132607685421185"
+        },
+        {
+          "word": "xxxxxxxxxx",
+          "count": "5333853972504799011866480859970943942400",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 2,
+      "reference": "+-",
+      "generic": "6258",
+      "cases": [
+        {
+          "word": "++",
+          "count": "6258",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "6257",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "--",
+          "count": "6258",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "-x",
+          "count": "6258",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "6258",
+          "deficit": 1,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 3,
+      "reference": "++-",
+      "generic": "78331386",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "78330126",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "78317594",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+--",
+          "count": "78317594",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-x",
+          "count": "78325128",
+          "deficit": 1,
+          "background": "39175081/2451419890563"
+        },
+        {
+          "word": "---",
+          "count": "78330126",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "xxx",
+          "count": "78330126",
+          "deficit": 2,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 4,
+      "reference": "++--",
+      "generic": "1470750103536",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "1470695053848",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "1470459770196",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++--",
+          "count": "1470381344976",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++ss",
+          "count": "1470696006804",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "1470750103536",
+          "deficit": 4,
+          "background": "572073707843/15342619955070296"
+        },
+        {
+          "word": "+---",
+          "count": "1470459770196",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+--s",
+          "count": "1470538488108",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--x",
+          "count": "1470585455556",
+          "deficit": 2,
+          "background": "39175081/1225742586488"
+        },
+        {
+          "word": "----",
+          "count": "1470695053848",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "--xx",
+          "count": "1470750103536",
+          "deficit": 4,
+          "background": "572073707843/15342619955070296"
+        },
+        {
+          "word": "--xy",
+          "count": "1470671772150",
+          "deficit": 3,
+          "background": "572073707843/15342619955070296"
+        },
+        {
+          "word": "--xz",
+          "count": "1470750103536",
+          "deficit": 4,
+          "background": "572073707843/15342619955070296"
+        },
+        {
+          "word": "-xyz",
+          "count": "1470671755806",
+          "deficit": 3,
+          "background": "572073707843/15342619955070296"
+        },
+        {
+          "word": "xxxx",
+          "count": "1470695053848",
+          "deficit": 4,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 5,
+      "reference": "+++--",
+      "generic": "36820228842023760",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "36817917789778800",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "36812027705552928",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++--",
+          "count": "36809082945237036",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++---",
+          "count": "36809082945237036",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++--s",
+          "count": "36812044349466032",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++--x",
+          "count": "36813799102465644",
+          "deficit": 2,
+          "background": "78350162/1634345209455"
+        },
+        {
+          "word": "++sss",
+          "count": "36817929298160280",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "36820130144477400",
+          "deficit": 6,
+          "background": "1225866634652/20457098986748235"
+        },
+        {
+          "word": "+----",
+          "count": "36812027705552928",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--xx",
+          "count": "36817187390968152",
+          "deficit": 4,
+          "background": "1225866634652/20457098986748235"
+        },
+        {
+          "word": "+--xy",
+          "count": "36815716506607792",
+          "deficit": 3,
+          "background": "1225866634652/20457098986748235"
+        },
+        {
+          "word": "+--xz",
+          "count": "36817187390968152",
+          "deficit": 4,
+          "background": "1225866634652/20457098986748235"
+        },
+        {
+          "word": "-----",
+          "count": "36817917789778800",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "--xyz",
+          "count": "36818757696958752",
+          "deficit": 5,
+          "background": "12019875698011687/192051245287592430180"
+        },
+        {
+          "word": "xxxxx",
+          "count": "36817917789778800",
+          "deficit": 6,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 6,
+      "reference": "+++---",
+      "generic": "1152252241382291545440",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "1152147044485663668000",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "1151962727071429612080",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++--",
+          "count": "1151852149576060201536",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++---",
+          "count": "1151815292568920248704",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++sss",
+          "count": "1152148053768087170088",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "1152248534853546125520",
+          "deficit": 9,
+          "background": "528204731336474463799/6010051670029917510052920"
+        },
+        {
+          "word": "++----",
+          "count": "1151852149576060201536",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++---s",
+          "count": "1151926229549452030392",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "++---x",
+          "count": "1151999699967207301392",
+          "deficit": 3,
+          "background": "195875405/3064421748633"
+        },
+        {
+          "word": "+-----",
+          "count": "1151962727071429612080",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+---xx",
+          "count": "1152132456850888052484",
+          "deficit": 6,
+          "background": "3187245415079/38357367027639261"
+        },
+        {
+          "word": "+---xy",
+          "count": "1152095633366932264140",
+          "deficit": 5,
+          "background": "3187245415079/38357367027639261"
+        },
+        {
+          "word": "+---xz",
+          "count": "1152132456850888052484",
+          "deficit": 6,
+          "background": "3187245415079/38357367027639261"
+        },
+        {
+          "word": "------",
+          "count": "1152147044485663668000",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "---xyz",
+          "count": "1152213556017120254136",
+          "deficit": 8,
+          "background": "64446677500611703/720197923310954764536"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "1152147044485663668000",
+          "deficit": 9,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 7,
+      "reference": "++++---",
+      "generic": "43270528420629194405908320",
+      "cases": [
+        {
+          "word": "+++++++",
+          "count": "43265228221767122862107040",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "++++++-",
+          "count": "43258306806465485371400160",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+++++--",
+          "count": "43253693119487882800684800",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++++---",
+          "count": "43251386452933818575608704",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++----",
+          "count": "43251386452933818575608704",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++---s",
+          "count": "43254866627132493593215872",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++---x",
+          "count": "43258310251788143715650496",
+          "deficit": 3,
+          "background": "195875405/2451550455389"
+        },
+        {
+          "word": "+++ssss",
+          "count": "43265255898268125190898064",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++xxxx",
+          "count": "43270261861234681352070432",
+          "deficit": 12,
+          "background": "261702498671591371427/2253799384508023689385034"
+        },
+        {
+          "word": "++-----",
+          "count": "43253693119487882800684800",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++---xx",
+          "count": "43262926992596109245650560",
+          "deficit": 6,
+          "background": "3268964634045/30686057050104113"
+        },
+        {
+          "word": "++---xy",
+          "count": "43261774619803085396399040",
+          "deficit": 5,
+          "background": "3268964634045/30686057050104113"
+        },
+        {
+          "word": "++---xz",
+          "count": "43262926992596109245650560",
+          "deficit": 6,
+          "background": "3268964634045/30686057050104113"
+        },
+        {
+          "word": "+------",
+          "count": "43258306806465485371400160",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+---xyz",
+          "count": "43265697170311115405623584",
+          "deficit": 8,
+          "background": "16878839187903363/144040351793188706422"
+        },
+        {
+          "word": "-------",
+          "count": "43265228221767122862107040",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxx",
+          "count": "43265228221767122862107040",
+          "deficit": 12,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 8,
+      "reference": "++++----",
+      "generic": "1895768391164606265311655315840",
+      "cases": [
+        {
+          "word": "++++++++",
+          "count": "1895472718811513890501563169920",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "+++++++-",
+          "count": "1895169489187698853859439692640",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "++++++--",
+          "count": "1894952925680531362118006304960",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++++---",
+          "count": "1894822999207065397452097291680",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++++----",
+          "count": "1894779692320881707959301167680",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++ssss",
+          "count": "1895474827862479199048993288064",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxx",
+          "count": "1895755044008115512628977196864",
+          "deficit": 16,
+          "background": "17502315637517376723921091283/117716308900182411460438311382680"
+        },
+        {
+          "word": "+++-----",
+          "count": "1894822999207065397452097291680",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++----s",
+          "count": "1894953614875358788865661821568",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++----x",
+          "count": "1895134950450266397729801854112",
+          "deficit": 4,
+          "background": "39175081/408593296908"
+        },
+        {
+          "word": "++------",
+          "count": "1894952925680531362118006304960",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++----xx",
+          "count": "1895373297305379109361177165376",
+          "deficit": 8,
+          "background": "665467100947/5114362297397436"
+        },
+        {
+          "word": "++----xy",
+          "count": "1895330020492768444642832270832",
+          "deficit": 7,
+          "background": "665467100947/5114362297397436"
+        },
+        {
+          "word": "++----xz",
+          "count": "1895373297305379109361177165376",
+          "deficit": 8,
+          "background": "665467100947/5114362297397436"
+        },
+        {
+          "word": "+-------",
+          "count": "1895169489187698853859439692640",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+----xyz",
+          "count": "1895532202456059532733037188064",
+          "deficit": 11,
+          "background": "1163005555352861/8002272207994521528"
+        },
+        {
+          "word": "--------",
+          "count": "1895472718811513890501563169920",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxx",
+          "count": "1895472718811513890501563169920",
+          "deficit": 16,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 9,
+      "reference": "+++++----",
+      "generic": "94923019114003000310419893319424640",
+      "cases": [
+        {
+          "word": "+++++++++",
+          "count": "94904847525510358806336216850967040",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "++++++++-",
+          "count": "94889665101385375198787162456490240",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++++++--",
+          "count": "94878279860953765685700082246699680",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++++---",
+          "count": "94870690451832056420476357508449440",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++++----",
+          "count": "94866895972600683013482453873938880",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++-----",
+          "count": "94866895972600683013482453873938880",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++----s",
+          "count": "94874529762164379429273206517793920",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++----x",
+          "count": "94885114908220482985371423018999360",
+          "deficit": 4,
+          "background": "156700324/1400895300567"
+        },
+        {
+          "word": "++++sssss",
+          "count": "94904934744211095481462973334600000",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxxx",
+          "count": "94922071538704933388888194775464320",
+          "deficit": 20,
+          "background": "6825406427294364169842306373/37669670243120301171059031694524"
+        },
+        {
+          "word": "+++------",
+          "count": "94870690451832056420476357508449440",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++----xx",
+          "count": "94896696335732783113931858111895360",
+          "deficit": 8,
+          "background": "2696890926202/17535006477197139"
+        },
+        {
+          "word": "+++----xy",
+          "count": "94894800215687340776790275667271680",
+          "deficit": 7,
+          "background": "2696890926202/17535006477197139"
+        },
+        {
+          "word": "+++----xz",
+          "count": "94896696335732783113931858111895360",
+          "deficit": 8,
+          "background": "2696890926202/17535006477197139"
+        },
+        {
+          "word": "++-------",
+          "count": "94878279860953765685700082246699680",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++----xyz",
+          "count": "94904292379287931841583006178527360",
+          "deficit": 11,
+          "background": "28606238863104661/164618640807926740932"
+        },
+        {
+          "word": "+--------",
+          "count": "94889665101385375198787162456490240",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "---------",
+          "count": "94904847525510358806336216850967040",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxxx",
+          "count": "94904847525510358806336216850967040",
+          "deficit": 20,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 6259,
+      "p": 62591,
+      "r": 10,
+      "reference": "+++++-----",
+      "generic": "5347013666691789007485952590683189971200",
+      "cases": [
+        {
+          "word": "++++++++++",
+          "count": "5345790913759948534407186777358457222400",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++-",
+          "count": "5344935721758757460560243604948361129600",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++++++--",
+          "count": "5344270666617538033105510541776049706240",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++++---",
+          "count": "5343795677684749751589012725649692712960",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++++----",
+          "count": "5343510704504664342668435586675229455360",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++++-----",
+          "count": "5343415716807707358633869794737245990400",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++sssss",
+          "count": "5345798143214777479632836308878347966400",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "+++++xxxxx",
+          "count": "5346954358098480730350030656292525705600",
+          "deficit": 25,
+          "background": "2404935461493714069347238446397579773/11067292738488947280673057493500381729080"
+        },
+        {
+          "word": "++++------",
+          "count": "5343510704504664342668435586675229455360",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++++-----s",
+          "count": "5343892759865503371003475608188127400320",
+          "deficit": 5,
+          "background": "0"
+        },
+        {
+          "word": "++++-----x",
+          "count": "5344574813108206195658891628049064593920",
+          "deficit": 5,
+          "background": "235050486/1838679162145"
+        },
+        {
+          "word": "+++-------",
+          "count": "5343795677684749751589012725649692712960",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++-----xx",
+          "count": "5345316198602351625859307691957435120480",
+          "deficit": 10,
+          "background": "4086195998786/23014747072568965"
+        },
+        {
+          "word": "+++-----xy",
+          "count": "5345221251140839550802903713620623830880",
+          "deficit": 9,
+          "background": "4086195998786/23014747072568965"
+        },
+        {
+          "word": "+++-----xz",
+          "count": "5345316198602351625859307691957435120480",
+          "deficit": 10,
+          "background": "4086195998786/23014747072568965"
+        },
+        {
+          "word": "++--------",
+          "count": "5344270666617538033105510541776049706240",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "++-----xyz",
+          "count": "5345829566580547343678885027296020459360",
+          "deficit": 14,
+          "background": "87462650443078867/432124891034554886840"
+        },
+        {
+          "word": "+---------",
+          "count": "5344935721758757460560243604948361129600",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "----------",
+          "count": "5345790913759948534407186777358457222400",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxxxx",
+          "count": "5345790913759948534407186777358457222400",
+          "deficit": 25,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 2,
+      "reference": "++",
+      "generic": "7505",
+      "cases": [
+        {
+          "word": "++",
+          "count": "7504",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "7504",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+x",
+          "count": "7505",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "7504",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 3,
+      "reference": "+++",
+      "generic": "112657555",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "112633728",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "112633728",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++x",
+          "count": "112650050",
+          "deficit": 2,
+          "background": "112680072/10147403951515"
+        },
+        {
+          "word": "xxx",
+          "count": "112633728",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 4,
+      "reference": "++++",
+      "generic": "2536710165935",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "2535966684840",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "2535966684840",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++s",
+          "count": "2536307223684",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++x",
+          "count": "2536362346710",
+          "deficit": 3,
+          "background": "338040216/15221443926205"
+        },
+        {
+          "word": "++ss",
+          "count": "2536418819376",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "2536484835812",
+          "deficit": 4,
+          "background": "5919985622736/228489094776263255"
+        },
+        {
+          "word": "++xy",
+          "count": "2536484835812",
+          "deficit": 4,
+          "background": "5919985622736/228489094776263255"
+        },
+        {
+          "word": "++xz",
+          "count": "2536597474424",
+          "deficit": 5,
+          "background": "5919985622736/228489094776263255"
+        },
+        {
+          "word": "+xyz",
+          "count": "2536597474424",
+          "deficit": 5,
+          "background": "5919985622736/228489094776263255"
+        },
+        {
+          "word": "xxxx",
+          "count": "2535966684840",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 5,
+      "reference": "+++++",
+      "generic": "76159649311866505",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "76130903384439960",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "76130903384439960",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++s",
+          "count": "76141126402282584",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++x",
+          "count": "76143626730834720",
+          "deficit": 4,
+          "background": "676080432/20295483900895"
+        },
+        {
+          "word": "+++xx",
+          "count": "76149354426534084",
+          "deficit": 6,
+          "background": "1812233597976/43522215548047835"
+        },
+        {
+          "word": "+++xy",
+          "count": "76149354426534084",
+          "deficit": 6,
+          "background": "1812233597976/43522215548047835"
+        },
+        {
+          "word": "+++xz",
+          "count": "76151890497358968",
+          "deficit": 7,
+          "background": "1812233597976/43522215548047835"
+        },
+        {
+          "word": "++sss",
+          "count": "76146152218265724",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "76149354426534084",
+          "deficit": 6,
+          "background": "1812233597976/43522215548047835"
+        },
+        {
+          "word": "++xyz",
+          "count": "76154574805447376",
+          "deficit": 8,
+          "background": "298336708888123104/6859928092467751704865"
+        },
+        {
+          "word": "xxxxx",
+          "count": "76130903384439960",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 6,
+      "reference": "++++++",
+      "generic": "2858195479025038066145",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "2856869247325163433120",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "2856869247325163433120",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++s",
+          "count": "2857252870930925455920",
+          "deficit": 5,
+          "background": "0"
+        },
+        {
+          "word": "+++++x",
+          "count": "2857378426796775865920",
+          "deficit": 5,
+          "background": "225360144/5073904775117"
+        },
+        {
+          "word": "++++xx",
+          "count": "2857645877905901861520",
+          "deficit": 8,
+          "background": "4397677850016/76164384579281287"
+        },
+        {
+          "word": "++++xy",
+          "count": "2857645877905901861520",
+          "deficit": 8,
+          "background": "4397677850016/76164384579281287"
+        },
+        {
+          "word": "++++xz",
+          "count": "2857722011726710678080",
+          "deficit": 9,
+          "background": "4397677850016/76164384579281287"
+        },
+        {
+          "word": "+++sss",
+          "count": "2857556891233810311120",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "2857731861829828884480",
+          "deficit": 9,
+          "background": "3144457431580425193440/51489248276444450746375717"
+        },
+        {
+          "word": "+++xyz",
+          "count": "2857887475094994745860",
+          "deficit": 11,
+          "background": "106639068994056648/1714993447571676739379"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "2856869247325163433120",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 7,
+      "reference": "+++++++",
+      "generic": "128718833397892589308840075",
+      "cases": [
+        {
+          "word": "+++++++",
+          "count": "128647726603578208867937040",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++-",
+          "count": "128647726603578208867937040",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++s",
+          "count": "128665001480380801185279600",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++++x",
+          "count": "128672084212973180098783200",
+          "deficit": 6,
+          "background": "338040216/6088712770055"
+        },
+        {
+          "word": "+++++xx",
+          "count": "128685942533263385106715920",
+          "deficit": 10,
+          "background": "6765649563096/91397667391295605"
+        },
+        {
+          "word": "+++++xy",
+          "count": "128685942533263385106715920",
+          "deficit": 10,
+          "background": "6765649563096/91397667391295605"
+        },
+        {
+          "word": "+++++xz",
+          "count": "128688799505637052759626240",
+          "deficit": 11,
+          "background": "6765649563096/91397667391295605"
+        },
+        {
+          "word": "++++xyz",
+          "count": "128698353601278798937798992",
+          "deficit": 14,
+          "background": "167575244902725384/2058001276649803137785"
+        },
+        {
+          "word": "+++ssss",
+          "count": "128682103971285661375481760",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++xxxx",
+          "count": "128692538952749766117121536",
+          "deficit": 12,
+          "background": "6231764029126243386672/77234729911390461957933265"
+        },
+        {
+          "word": "xxxxxxx",
+          "count": "128647726603578208867937040",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 8,
+      "reference": "++++++++",
+      "generic": "6763016225558674534875766380575",
+      "cases": [
+        {
+          "word": "++++++++",
+          "count": "6758671620912325086700206823680",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++-",
+          "count": "6758671620912325086700206823680",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++s",
+          "count": "6759579175337815804990867604400",
+          "deficit": 7,
+          "background": "0"
+        },
+        {
+          "word": "+++++++x",
+          "count": "6760026342335044744063898158800",
+          "deficit": 7,
+          "background": "2366281512/35517603824965"
+        },
+        {
+          "word": "++++++xx",
+          "count": "6760833232638925508485697952480",
+          "deficit": 12,
+          "background": "48205210882032/533154751016549615"
+        },
+        {
+          "word": "++++++xy",
+          "count": "6760833232638925508485697952480",
+          "deficit": 12,
+          "background": "48205210882032/533154751016549615"
+        },
+        {
+          "word": "++++++xz",
+          "count": "6760961884771092633226608298800",
+          "deficit": 13,
+          "background": "48205210882032/533154751016549615"
+        },
+        {
+          "word": "+++++xyz",
+          "count": "6761549918151358727586956372640",
+          "deficit": 17,
+          "background": "1212379347518154144/12005045528639647680955"
+        },
+        {
+          "word": "++++ssss",
+          "count": "6760737461594470565819745753984",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxx",
+          "count": "6761437356703774469226660924480",
+          "deficit": 16,
+          "background": "12587234070844153542252826698048/121833032096949298275972981039506395"
+        },
+        {
+          "word": "xxxxxxxx",
+          "count": "6758671620912325086700206823680",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 9,
+      "reference": "+++++++++",
+      "generic": "406098835296121729795685143854387025",
+      "cases": [
+        {
+          "word": "+++++++++",
+          "count": "405800851284669479391774032244266880",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++++-",
+          "count": "405800851284669479391774032244266880",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++++s",
+          "count": "405855342080964652287330715742029440",
+          "deficit": 8,
+          "background": "0"
+        },
+        {
+          "word": "++++++++x",
+          "count": "405886697873593831108458377502768000",
+          "deficit": 8,
+          "background": "3155042016/40591643799655"
+        },
+        {
+          "word": "+++++++xx",
+          "count": "405939257977598425962655816280071680",
+          "deficit": 14,
+          "background": "65119278449736/609321165076621205"
+        },
+        {
+          "word": "+++++++xy",
+          "count": "405939257977598425962655816280071680",
+          "deficit": 14,
+          "background": "65119278449736/609321165076621205"
+        },
+        {
+          "word": "+++++++xz",
+          "count": "405946016869941499948382684836127520",
+          "deficit": 15,
+          "background": "65119278449736/609321165076621205"
+        },
+        {
+          "word": "++++++xyz",
+          "count": "405985576867491609482799686117271840",
+          "deficit": 20,
+          "background": "1656704713983864912/13720084674030279672985"
+        },
+        {
+          "word": "++++sssss",
+          "count": "405936436123267364831200431812709120",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxxx",
+          "count": "405987720704612426684866174961489280",
+          "deficit": 20,
+          "background": "24543296119838825208578965344336/194934799177316595528187524114131485"
+        },
+        {
+          "word": "xxxxxxxxx",
+          "count": "405800851284669479391774032244266880",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 10,
+      "reference": "++++++++++",
+      "generic": "27433194620758911212887918522795406699825",
+      "cases": [
+        {
+          "word": "++++++++++",
+          "count": "27410524861020607478376730431642484339200",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++-",
+          "count": "27410524861020607478376730431642484339200",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++s",
+          "count": "27414205529247623907638196675026428494720",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++x",
+          "count": "27416627964806318523276809937679875772800",
+          "deficit": 9,
+          "background": "4056482592/45665683774345"
+        },
+        {
+          "word": "++++++++xx",
+          "count": "27420428160378385840594030893511272410880",
+          "deficit": 16,
+          "background": "84570450518592/685487579136692795"
+        },
+        {
+          "word": "++++++++xy",
+          "count": "27420428160378385840594030893511272410880",
+          "deficit": 16,
+          "background": "84570450518592/685487579136692795"
+        },
+        {
+          "word": "++++++++xz",
+          "count": "27420833973918533172354352854527921406720",
+          "deficit": 17,
+          "background": "84570450518592/685487579136692795"
+        },
+        {
+          "word": "+++++++xyz",
+          "count": "27423752186808451632481551897450644237760",
+          "deficit": 23,
+          "background": "2170852323910759224/15435123819420911665015"
+        },
+        {
+          "word": "+++++sssss",
+          "count": "27420707063180182331171922974853321384000",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "+++++xxxxx",
+          "count": "27424854629697028887813030347461600814400",
+          "deficit": 25,
+          "background": "74622581927015777132458216638988079644896/494198027815123481935690697020750133534667445"
+        },
+        {
+          "word": "xxxxxxxxxx",
+          "count": "27410524861020607478376730431642484339200",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 11,
+      "reference": "+++++++++++",
+      "generic": "2059108155039543116728154276402500431482164675",
+      "cases": [
+        {
+          "word": "+++++++++++",
+          "count": "2057213665469946685627892383646027652586656000",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++++++-",
+          "count": "2057213665469946685627892383646027652586656000",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++++++s",
+          "count": "2057489906393519412500799542044951168435257600",
+          "deficit": 10,
+          "background": "0"
+        },
+        {
+          "word": "++++++++++x",
+          "count": "2057694565299337591496995687876348159429382400",
+          "deficit": 10,
+          "background": "1014120648/10147944749807"
+        },
+        {
+          "word": "+++++++++xx",
+          "count": "2057997069623688396856465125078000655087852800",
+          "deficit": 18,
+          "background": "21311745417720/152330798639352877"
+        },
+        {
+          "word": "+++++++++xy",
+          "count": "2057997069623688396856465125078000655087852800",
+          "deficit": 18,
+          "background": "21311745417720/152330798639352877"
+        },
+        {
+          "word": "+++++++++xz",
+          "count": "2058024480971802351126322700139323873552956800",
+          "deficit": 19,
+          "background": "21311745417720/152330798639352877"
+        },
+        {
+          "word": "++++++++xyz",
+          "count": "2058259798517302313417338842399059034288518400",
+          "deficit": 26,
+          "background": "550964435459767416/3430032592962308731409"
+        },
+        {
+          "word": "+++++ssssss",
+          "count": "2058038620952484055107134675561892409279555200",
+          "deficit": 30,
+          "background": "0"
+        },
+        {
+          "word": "+++++xxxxxx",
+          "count": "2058401737204189703562427976501469625366972800",
+          "deficit": 30,
+          "background": "20705446433371410172670162278743331865496/117667242207728444323021802178243855645541099"
+        },
+        {
+          "word": "xxxxxxxxxxx",
+          "count": "2057213665469946685627892383646027652586656000",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7506,
+      "p": 90073,
+      "r": 12,
+      "reference": "++++++++++++",
+      "generic": "170010264820839877432660057831172448125324926391375",
+      "cases": [
+        {
+          "word": "++++++++++++",
+          "count": "169837747883340063323309531690870009535708307276800",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++++-",
+          "count": "169837747883340063323309531690870009535708307276800",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++++s",
+          "count": "169860553523281480487157528133375585266107195116800",
+          "deficit": 11,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++++x",
+          "count": "169879336087156397693920895438350533838660646400000",
+          "deficit": 11,
+          "background": "1239480792/11162752744745"
+        },
+        {
+          "word": "++++++++++xx",
+          "count": "169905649590924273044056082375669646730518044659200",
+          "deficit": 20,
+          "background": "3745260233136/23937725921623885"
+        },
+        {
+          "word": "++++++++++xy",
+          "count": "169905649590924273044056082375669646730518044659200",
+          "deficit": 20,
+          "background": "3745260233136/23937725921623885"
+        },
+        {
+          "word": "++++++++++xz",
+          "count": "169907706864090946701448466585295606944963301734400",
+          "deficit": 21,
+          "background": "3745260233136/23937725921623885"
+        },
+        {
+          "word": "+++++++++xyz",
+          "count": "169928349528239094202759924469164210597967569512960",
+          "deficit": 29,
+          "background": "681722854829619696/3773040422040435129815"
+        },
+        {
+          "word": "++++++ssssss",
+          "count": "169912081386044621434550439822739215414308770656000",
+          "deficit": 36,
+          "background": "0"
+        },
+        {
+          "word": "++++++xxxxxx",
+          "count": "169946638210677811016802605471397482083328732025600",
+          "deficit": 36,
+          "background": "3553842594485947746753016963407067846511755402992/17500953809380011748562273587459652479991305251257509"
+        },
+        {
+          "word": "xxxxxxxxxxxx",
+          "count": "169837747883340063323309531690870009535708307276800",
+          "deficit": 0,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 2,
+      "reference": "+-",
+      "generic": "7530",
+      "cases": [
+        {
+          "word": "++",
+          "count": "7530",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+-",
+          "count": "7529",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "--",
+          "count": "7530",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "-x",
+          "count": "7530",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "xx",
+          "count": "7530",
+          "deficit": 1,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 3,
+      "reference": "++-",
+      "generic": "113409330",
+      "cases": [
+        {
+          "word": "+++",
+          "count": "113408166",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++-",
+          "count": "113392874",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+--",
+          "count": "113392874",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+-x",
+          "count": "113401800",
+          "deficit": 1,
+          "background": "56715961/5124570690045"
+        },
+        {
+          "word": "---",
+          "count": "113408166",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "xxx",
+          "count": "113408166",
+          "deficit": 2,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 4,
+      "reference": "++--",
+      "generic": "2562143583360",
+      "cases": [
+        {
+          "word": "++++",
+          "count": "2562080265840",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++-",
+          "count": "2561734692528",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++--",
+          "count": "2561619486696",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++ss",
+          "count": "2562078635496",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++xx",
+          "count": "2562143583360",
+          "deficit": 4,
+          "background": "996556150731/38591433676498880"
+        },
+        {
+          "word": "+---",
+          "count": "2561734692528",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+--s",
+          "count": "2561848773090",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--x",
+          "count": "2561906252820",
+          "deficit": 2,
+          "background": "56715961/2562342054080"
+        },
+        {
+          "word": "----",
+          "count": "2562080265840",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "--xx",
+          "count": "2562143583360",
+          "deficit": 4,
+          "background": "996556150731/38591433676498880"
+        },
+        {
+          "word": "--xy",
+          "count": "2562030174030",
+          "deficit": 3,
+          "background": "996556150731/38591433676498880"
+        },
+        {
+          "word": "--xz",
+          "count": "2562143583360",
+          "deficit": 4,
+          "background": "996556150731/38591433676498880"
+        },
+        {
+          "word": "-xyz",
+          "count": "2562030154782",
+          "deficit": 3,
+          "background": "996556150731/38591433676498880"
+        },
+        {
+          "word": "xxxx",
+          "count": "2562080265840",
+          "deficit": 4,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 5,
+      "reference": "+++--",
+      "generic": "77179451161553280",
+      "cases": [
+        {
+          "word": "+++++",
+          "count": "77176212987439080",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++-",
+          "count": "77165803550805792",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++--",
+          "count": "77160598815385668",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++---",
+          "count": "77160598815385668",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++--s",
+          "count": "77165799662462456",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++--x",
+          "count": "77168355481903260",
+          "deficit": 2,
+          "background": "113431922/3416493878145"
+        },
+        {
+          "word": "++sss",
+          "count": "77176112992906296",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++xxx",
+          "count": "77179319153093160",
+          "deficit": 6,
+          "background": "2135469363572/51455814298741845"
+        },
+        {
+          "word": "+----",
+          "count": "77165803550805792",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+--xx",
+          "count": "77174168554961880",
+          "deficit": 4,
+          "background": "2135469363572/51455814298741845"
+        },
+        {
+          "word": "+--xy",
+          "count": "77171606224352272",
+          "deficit": 3,
+          "background": "2135469363572/51455814298741845"
+        },
+        {
+          "word": "+--xz",
+          "count": "77174168554961880",
+          "deficit": 4,
+          "background": "2135469363572/51455814298741845"
+        },
+        {
+          "word": "-----",
+          "count": "77176212987439080",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "--xyz",
+          "count": "77176888458032784",
+          "deficit": 5,
+          "background": "8398093929042889/193748292772862627040"
+        },
+        {
+          "word": "xxxxx",
+          "count": "77176212987439080",
+          "deficit": 6,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 6,
+      "reference": "+++---",
+      "generic": "2906115054037127205120",
+      "cases": [
+        {
+          "word": "++++++",
+          "count": "2905936578843654906720",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++-",
+          "count": "2905544632452378367320",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++--",
+          "count": "2905309474634317061760",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++---",
+          "count": "2905231090362721077960",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++sss",
+          "count": "2905934047438707539640",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++xxx",
+          "count": "2906109089121974465520",
+          "deficit": 9,
+          "background": "266431240657014032735/4377238929641621615138496"
+        },
+        {
+          "word": "++----",
+          "count": "2905309474634317061760",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++---s",
+          "count": "2905465306667436153960",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "++---x",
+          "count": "2905594284865781482560",
+          "deficit": 3,
+          "background": "56715961/1281193710663"
+        },
+        {
+          "word": "+-----",
+          "count": "2905544632452378367320",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+---xx",
+          "count": "2905866586543785511500",
+          "deficit": 6,
+          "background": "1110441800419/19296058476295443"
+        },
+        {
+          "word": "+---xy",
+          "count": "2905789402280845122840",
+          "deficit": 5,
+          "background": "1110441800419/19296058476295443"
+        },
+        {
+          "word": "+---xz",
+          "count": "2905866586543785511500",
+          "deficit": 6,
+          "background": "1110441800419/19296058476295443"
+        },
+        {
+          "word": "------",
+          "count": "2905936578843654906720",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "---xyz",
+          "count": "2906034872117811125160",
+          "deficit": 8,
+          "background": "27016736896260887/435936553096466648256"
+        },
+        {
+          "word": "xxxxxx",
+          "count": "2905936578843654906720",
+          "deficit": 9,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 7,
+      "reference": "++++---",
+      "generic": "131312808716667592763347200",
+      "cases": [
+        {
+          "word": "+++++++",
+          "count": "131301947200632752814580800",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "++++++-",
+          "count": "131284237567370871257136720",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+++++--",
+          "count": "131272431920437444813128960",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++++---",
+          "count": "131266529329506187174165152",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++----",
+          "count": "131266529329506187174165152",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++---s",
+          "count": "131275370979669054082826736",
+          "deficit": 3,
+          "background": "0"
+        },
+        {
+          "word": "+++---x",
+          "count": "131282621400234485132255520",
+          "deficit": 3,
+          "background": "56715961/1024959505255"
+        },
+        {
+          "word": "+++ssss",
+          "count": "131301759940803646552885536",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++xxxx",
+          "count": "131312287111420931158356480",
+          "deficit": 12,
+          "background": "132005015110713294079/1641482762638653791787280"
+        },
+        {
+          "word": "++-----",
+          "count": "131272431920437444813128960",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++---xx",
+          "count": "131293852296878700492820560",
+          "deficit": 6,
+          "background": "1138913212841/15436915108645555"
+        },
+        {
+          "word": "++---xy",
+          "count": "131290945986317600081821248",
+          "deficit": 5,
+          "background": "1138913212841/15436915108645555"
+        },
+        {
+          "word": "++---xz",
+          "count": "131293852296878700492820560",
+          "deficit": 6,
+          "background": "1138913212841/15436915108645555"
+        },
+        {
+          "word": "+------",
+          "count": "131284237567370871257136720",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+---xyz",
+          "count": "131300697856763248825923792",
+          "deficit": 8,
+          "background": "7075793739857581/87187696533630094640"
+        },
+        {
+          "word": "-------",
+          "count": "131301947200632752814580800",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxx",
+          "count": "131301947200632752814580800",
+          "deficit": 12,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 8,
+      "reference": "++++----",
+      "generic": "6922286024307848820112610995200",
+      "cases": [
+        {
+          "word": "++++++++",
+          "count": "6921555056292249546463590168960",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "+++++++-",
+          "count": "6920621499903533916452945970480",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "++++++--",
+          "count": "6919954726928128174228245098400",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++++---",
+          "count": "6919554684348154309515939792720",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++++----",
+          "count": "6919421340355573392351826173504",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++ssss",
+          "count": "6921547380237635739609559500672",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxx",
+          "count": "6922254598738226085605679832320",
+          "deficit": 16,
+          "background": "89469857506826272537293573217/868871881770518363083384713151680"
+        },
+        {
+          "word": "+++-----",
+          "count": "6919554684348154309515939792720",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++----s",
+          "count": "6919952816846834507101368868992",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++----x",
+          "count": "6920412655031860632130035504000",
+          "deficit": 4,
+          "background": "397011727/5978949350340"
+        },
+        {
+          "word": "++------",
+          "count": "6919954726928128174228245098400",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++----xx",
+          "count": "6921107485961448550508788972320",
+          "deficit": 8,
+          "background": "8114749551997/90048956165470740"
+        },
+        {
+          "word": "++----xy",
+          "count": "6920976161377360862973736616496",
+          "deficit": 7,
+          "background": "8114749551997/90048956165470740"
+        },
+        {
+          "word": "++----xz",
+          "count": "6921107485961448550508788972320",
+          "deficit": 8,
+          "background": "8114749551997/90048956165470740"
+        },
+        {
+          "word": "+-------",
+          "count": "6920621499903533916452945970480",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+----xyz",
+          "count": "6921578427224290814327711196912",
+          "deficit": 11,
+          "background": "51192204750775831/508596504422578739520"
+        },
+        {
+          "word": "--------",
+          "count": "6921555056292249546463590168960",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxx",
+          "count": "6921555056292249546463590168960",
+          "deficit": 16,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 9,
+      "reference": "+++++----",
+      "generic": "417046966106474967865324474627814400",
+      "cases": [
+        {
+          "word": "+++++++++",
+          "count": "416992808173907227368351899556362880",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "++++++++-",
+          "count": "416936565714807383538031212555688320",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+++++++--",
+          "count": "416894387613460459650917300838911040",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++++++---",
+          "count": "416866270661505227598148544891734080",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++++----",
+          "count": "416852212720191544771422212026990080",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++-----",
+          "count": "416852212720191544771422212026990080",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++----s",
+          "count": "416880282102896850268162659030532224",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++----x",
+          "count": "416912530370488460656088105609426880",
+          "deficit": 4,
+          "background": "1588046908/20499303523215"
+        },
+        {
+          "word": "++++sssss",
+          "count": "416992132121752706862747264934063680",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "++++xxxxx",
+          "count": "417044267418938001976907718543705600",
+          "deficit": 20,
+          "background": "174453351541108472142949190819/1390208855925756090207804716982240"
+        },
+        {
+          "word": "+++------",
+          "count": "416866270661505227598148544891734080",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "+++----xx",
+          "count": "416952626785805713393771915461652800",
+          "deficit": 8,
+          "background": "32886069394318/308740010363141115"
+        },
+        {
+          "word": "+++----xy",
+          "count": "416945703736252847169535209930377856",
+          "deficit": 7,
+          "background": "32886069394318/308740010363141115"
+        },
+        {
+          "word": "+++----xz",
+          "count": "416952626785805713393771915461652800",
+          "deficit": 8,
+          "background": "32886069394318/308740010363141115"
+        },
+        {
+          "word": "++-------",
+          "count": "416894387613460459650917300838911040",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "++----xyz",
+          "count": "416979406033503444645913211966387328",
+          "deficit": 11,
+          "background": "419721933408087103/3487527157062042035040"
+        },
+        {
+          "word": "+--------",
+          "count": "416936565714807383538031212555688320",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "---------",
+          "count": "416992808173907227368351899556362880",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxxx",
+          "count": "416992808173907227368351899556362880",
+          "deficit": 20,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 10,
+      "reference": "+++++-----",
+      "generic": "28266609268764660371975962241324004403200",
+      "cases": [
+        {
+          "word": "++++++++++",
+          "count": "28262217949232587273710679270329174009600",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++-",
+          "count": "28258406052816387993490525766779268807040",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "++++++++--",
+          "count": "28255441527116071008652430443521353352960",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++++++---",
+          "count": "28253324160155414205417456491049502699680",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++++----",
+          "count": "28252053800535226202679167945196743779200",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++++-----",
+          "count": "28251630357420950005042867430815137316800",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++sssss",
+          "count": "28262179817221484793761490807293713718400",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "+++++xxxxx",
+          "count": "28266406031400369304774365056166759979200",
+          "deficit": 25,
+          "background": "88992558560575631285889329412111468239/591328305427330706434394360100734780076480"
+        },
+        {
+          "word": "++++------",
+          "count": "28252053800535226202679167945196743779200",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++++-----s",
+          "count": "28253740559582079199375011558510616226880",
+          "deficit": 5,
+          "background": "0"
+        },
+        {
+          "word": "++++-----x",
+          "count": "28256242308770300293635857609061339475200",
+          "deficit": 5,
+          "background": "340295766/3843626499235"
+        },
+        {
+          "word": "+++-------",
+          "count": "28253324160155414205417456491049502699680",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++-----xx",
+          "count": "28259322728822557298951948526684045938400",
+          "deficit": 10,
+          "background": "7118193401266/57888858704978335"
+        },
+        {
+          "word": "+++-----xy",
+          "count": "28258905617174451211094540196522826128720",
+          "deficit": 9,
+          "background": "7118193401266/57888858704978335"
+        },
+        {
+          "word": "+++-----xz",
+          "count": "28259322728822557298951948526684045938400",
+          "deficit": 10,
+          "background": "7118193401266/57888858704978335"
+        },
+        {
+          "word": "++--------",
+          "count": "28255441527116071008652430443521353352960",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "++-----xyz",
+          "count": "28261496036011120443528008428199161699200",
+          "deficit": 14,
+          "background": "183326642302007927/1307825095862870544320"
+        },
+        {
+          "word": "+---------",
+          "count": "28258406052816387993490525766779268807040",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "----------",
+          "count": "28262217949232587273710679270329174009600",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxxxx",
+          "count": "28262217949232587273710679270329174009600",
+          "deficit": 25,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 11,
+      "reference": "++++++-----",
+      "generic": "2128730077421397807953137740431869447600588800",
+      "cases": [
+        {
+          "word": "+++++++++++",
+          "count": "2128342749497172905045644501027066625936371200",
+          "deficit": 30,
+          "background": "0"
+        },
+        {
+          "word": "++++++++++-",
+          "count": "2128055687495602035795043092998654477804812800",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++--",
+          "count": "2127826060921247404971237306097668454191974400",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "++++++++---",
+          "count": "2127653854421979246290814875176999913764435200",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+++++++----",
+          "count": "2127539056484777413469206249138485357686304000",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++++++-----",
+          "count": "2127481659434808035648920262324093072998924800",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++------",
+          "count": "2127481659434808035648920262324093072998924800",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "+++++-----s",
+          "count": "2127624893074376385008212241752217155723987200",
+          "deficit": 5,
+          "background": "0"
+        },
+        {
+          "word": "+++++-----x",
+          "count": "2127836565693482120045496290818530835713446400",
+          "deficit": 5,
+          "background": "56715961/569426988169"
+        },
+        {
+          "word": "+++++ssssss",
+          "count": "2128338837892941447476445835871956305450873600",
+          "deficit": 30,
+          "background": "0"
+        },
+        {
+          "word": "+++++xxxxxx",
+          "count": "2128710721853402670863807278225226822805004800",
+          "deficit": 30,
+          "background": "21606084280149670710689751242341408181/123194487532994489794367060044335054644184"
+        },
+        {
+          "word": "++++-------",
+          "count": "2127539056484777413469206249138485357686304000",
+          "deficit": 2,
+          "background": "0"
+        },
+        {
+          "word": "++++-----xx",
+          "count": "2128064188969390945354109289858398575995302400",
+          "deficit": 10,
+          "background": "1195856037685/8576139868813309"
+        },
+        {
+          "word": "++++-----xy",
+          "count": "2128035916810978118116112157520735710137779200",
+          "deficit": 9,
+          "background": "1195856037685/8576139868813309"
+        },
+        {
+          "word": "++++-----xz",
+          "count": "2128064188969390945354109289858398575995302400",
+          "deficit": 10,
+          "background": "1195856037685/8576139868813309"
+        },
+        {
+          "word": "+++--------",
+          "count": "2127653854421979246290814875176999913764435200",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+++-----xyz",
+          "count": "2128222549935605545274272266723911725421510400",
+          "deficit": 14,
+          "background": "11632120149974417/72657056968586353848"
+        },
+        {
+          "word": "++---------",
+          "count": "2127826060921247404971237306097668454191974400",
+          "deficit": 12,
+          "background": "0"
+        },
+        {
+          "word": "+----------",
+          "count": "2128055687495602035795043092998654477804812800",
+          "deficit": 20,
+          "background": "0"
+        },
+        {
+          "word": "-----------",
+          "count": "2128342749497172905045644501027066625936371200",
+          "deficit": 30,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxxxxx",
+          "count": "2128342749497172905045644501027066625936371200",
+          "deficit": 30,
+          "background": "0"
+        }
+      ]
+    },
+    {
+      "e": 7531,
+      "p": 90373,
+      "r": 12,
+      "reference": "++++++------",
+      "generic": "176343999613588594410837930417376065039232776192000",
+      "cases": [
+        {
+          "word": "++++++++++++",
+          "count": "176307045532902871499009611998030631970049834700800",
+          "deficit": 36,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++++-",
+          "count": "176283266004995986538958641889969897484748333299200",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "++++++++++--",
+          "count": "176263812053272449252121795074927786521734148620800",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "+++++++++---",
+          "count": "176248682462250121634504184510064368823874065989120",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "++++++++----",
+          "count": "176237876286653170167368616715278639587049599262720",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "+++++++-----",
+          "count": "176231392851337689289836741141117714967073785852800",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "++++++------",
+          "count": "176229231751238581732949372584122956540754809529600",
+          "deficit": 0,
+          "background": "0"
+        },
+        {
+          "word": "++++++ssssss",
+          "count": "176306765100645213308612105239194025131176699328000",
+          "deficit": 36,
+          "background": "0"
+        },
+        {
+          "word": "++++++xxxxxx",
+          "count": "176342250418932811099401960879258679067790536793600",
+          "deficit": 36,
+          "background": "3733171012676614242383034121206478911039406631/18445296616989400512373444775011026765961323706944"
+        },
+        {
+          "word": "+++++-------",
+          "count": "176231392851337689289836741141117714967073785852800",
+          "deficit": 1,
+          "background": "0"
+        },
+        {
+          "word": "+++++------s",
+          "count": "176242157533974183408056109870860844868708766400000",
+          "deficit": 6,
+          "background": "0"
+        },
+        {
+          "word": "+++++------x",
+          "count": "176261659960532318466128214276580052371299546048000",
+          "deficit": 6,
+          "background": "623875571/5637333987960"
+        },
+        {
+          "word": "++++--------",
+          "count": "176237876286653170167368616715278639587049599262720",
+          "deficit": 4,
+          "background": "0"
+        },
+        {
+          "word": "++++------xx",
+          "count": "176282550044000927903375729593795255869945271526400",
+          "deficit": 12,
+          "background": "13239830651801/84903887192665560"
+        },
+        {
+          "word": "++++------xy",
+          "count": "176280420756869091251281100060141216608409227729920",
+          "deficit": 11,
+          "background": "13239830651801/84903887192665560"
+        },
+        {
+          "word": "++++------xz",
+          "count": "176282550044000927903375729593795255869945271526400",
+          "deficit": 12,
+          "background": "13239830651801/84903887192665560"
+        },
+        {
+          "word": "+++---------",
+          "count": "176248682462250121634504184510064368823874065989120",
+          "deficit": 9,
+          "background": "0"
+        },
+        {
+          "word": "+++------xyz",
+          "count": "176297571505007282161501350647420689374013078584960",
+          "deficit": 17,
+          "background": "43178188984270541/239768577432087541440"
+        },
+        {
+          "word": "++----------",
+          "count": "176263812053272449252121795074927786521734148620800",
+          "deficit": 16,
+          "background": "0"
+        },
+        {
+          "word": "+-----------",
+          "count": "176283266004995986538958641889969897484748333299200",
+          "deficit": 25,
+          "background": "0"
+        },
+        {
+          "word": "------------",
+          "count": "176307045532902871499009611998030631970049834700800",
+          "deficit": 36,
+          "background": "0"
+        },
+        {
+          "word": "xxxxxxxxxxxx",
+          "count": "176307045532902871499009611998030631970049834700800",
+          "deficit": 36,
+          "background": "0"
+        }
+      ]
+    }
+  ]
+}

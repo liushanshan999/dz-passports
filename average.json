@@ -1,0 +1,886 @@
+{
+  "direct": 66,
+  "lists": 92,
+  "nonprimitive": 136,
+  "differing_untwisted": 88,
+  "inadmissible_formal_value": -12,
+  "rows": [
+    {
+      "e": 4,
+      "p": 5,
+      "n": 3,
+      "lists": 1,
+      "characters": [
+        1,
+        2
+      ],
+      "nonprimitive": 1,
+      "differing_untwisted": 0
+    },
+    {
+      "e": 4,
+      "p": 13,
+      "n": 3,
+      "lists": 10,
+      "characters": [
+        1,
+        2,
+        3
+      ],
+      "nonprimitive": 10,
+      "differing_untwisted": 9
+    },
+    {
+      "e": 4,
+      "p": 13,
+      "n": 5,
+      "lists": 21,
+      "characters": [
+        1,
+        2
+      ],
+      "nonprimitive": 21,
+      "differing_untwisted": 21
+    },
+    {
+      "e": 4,
+      "p": 13,
+      "n": 7,
+      "lists": 36,
+      "characters": [
+        1,
+        2
+      ],
+      "nonprimitive": 36,
+      "differing_untwisted": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "n": 3,
+      "lists": 1,
+      "characters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonprimitive": 3,
+      "differing_untwisted": 2
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "n": 5,
+      "lists": 1,
+      "characters": [
+        1,
+        2
+      ],
+      "nonprimitive": 1,
+      "differing_untwisted": 0
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "n": 3,
+      "lists": 4,
+      "characters": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "nonprimitive": 12,
+      "differing_untwisted": 8
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "n": 4,
+      "lists": 5,
+      "characters": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonprimitive": 15,
+      "differing_untwisted": 15
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "n": 2,
+      "lists": 3,
+      "characters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "nonprimitive": 9,
+      "differing_untwisted": 6
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "n": 4,
+      "lists": 5,
+      "characters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "nonprimitive": 15,
+      "differing_untwisted": 15
+    },
+    {
+      "e": 9,
+      "p": 19,
+      "n": 3,
+      "lists": 4,
+      "characters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nonprimitive": 8,
+      "differing_untwisted": 8
+    },
+    {
+      "e": 10,
+      "p": 11,
+      "n": 3,
+      "lists": 1,
+      "characters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "nonprimitive": 5,
+      "differing_untwisted": 4
+    }
+  ],
+  "ideals": [
+    {
+      "e": 4,
+      "p": 5,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 4,
+      "p": 5,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        2
+      ],
+      "degree": 0
+    },
+    {
+      "e": 4,
+      "p": 5,
+      "ell": 2,
+      "weights": [
+        1,
+        2,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 4,
+      "p": 5,
+      "ell": 2,
+      "weights": [
+        1,
+        2,
+        2
+      ],
+      "degree": 0
+    },
+    {
+      "e": 4,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 4,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        5
+      ],
+      "degree": 8
+    },
+    {
+      "e": 4,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        5,
+        1
+      ],
+      "degree": 8
+    },
+    {
+      "e": 4,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        5,
+        5
+      ],
+      "degree": 8
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 24
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        3
+      ],
+      "degree": 16
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 2,
+      "weights": [
+        1,
+        3,
+        1
+      ],
+      "degree": 16
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 2,
+      "weights": [
+        1,
+        3,
+        3
+      ],
+      "degree": 16
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        1,
+        2
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        1,
+        3
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        2,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        2,
+        2
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        2,
+        3
+      ],
+      "degree": 9
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        3,
+        1
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        3,
+        2
+      ],
+      "degree": 9
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 3,
+      "weights": [
+        1,
+        3,
+        3
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 4,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 4,
+      "weights": [
+        1,
+        1,
+        3
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 4,
+      "weights": [
+        1,
+        3,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 7,
+      "ell": 4,
+      "weights": [
+        1,
+        3,
+        3
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 24
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        1,
+        4
+      ],
+      "degree": 24
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        4,
+        1
+      ],
+      "degree": 24
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 2,
+      "weights": [
+        1,
+        4,
+        4
+      ],
+      "degree": 24
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        1,
+        3
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        1,
+        4
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        3,
+        1
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        3,
+        3
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        3,
+        4
+      ],
+      "degree": 9
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        4,
+        1
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        4,
+        3
+      ],
+      "degree": 9
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 3,
+      "weights": [
+        1,
+        4,
+        4
+      ],
+      "degree": 18
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 4,
+      "weights": [
+        1,
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 4,
+      "weights": [
+        1,
+        1,
+        4
+      ],
+      "degree": 8
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 4,
+      "weights": [
+        1,
+        4,
+        1
+      ],
+      "degree": 8
+    },
+    {
+      "e": 6,
+      "p": 13,
+      "ell": 4,
+      "weights": [
+        1,
+        4,
+        4
+      ],
+      "degree": 8
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 2,
+      "weights": [
+        1,
+        1
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 2,
+      "weights": [
+        1,
+        2
+      ],
+      "degree": 6
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        2
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        4
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        8
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 6,
+      "weights": [
+        1,
+        1
+      ],
+      "degree": 0
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 6,
+      "weights": [
+        1,
+        2
+      ],
+      "degree": 2
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 2,
+      "weights": [
+        1,
+        3
+      ],
+      "degree": 6
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 2,
+      "weights": [
+        1,
+        6
+      ],
+      "degree": 6
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        3
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        6
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        12
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        1,
+        7
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 6,
+      "weights": [
+        1,
+        3
+      ],
+      "degree": 2
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 6,
+      "weights": [
+        1,
+        6
+      ],
+      "degree": 2
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 2,
+      "weights": [
+        3,
+        3
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 2,
+      "weights": [
+        3,
+        6
+      ],
+      "degree": 6
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        3,
+        3
+      ],
+      "degree": 0
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        3,
+        6
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        3,
+        12
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 4,
+      "weights": [
+        3,
+        7
+      ],
+      "degree": 4
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 6,
+      "weights": [
+        3,
+        3
+      ],
+      "degree": 0
+    },
+    {
+      "e": 8,
+      "p": 17,
+      "ell": 6,
+      "weights": [
+        3,
+        6
+      ],
+      "degree": 2
+    }
+  ]
+}

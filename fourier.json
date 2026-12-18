@@ -1,0 +1,21 @@
+{
+  "cycle_equals_gamma": 457,
+  "direct_ideals": 121,
+  "example": {
+    "p": 8404993,
+    "e": 2048,
+    "max_r": 4104,
+    "h": 8404991,
+    "generator": 5,
+    "cosets": 4104,
+    "prime_divisors": [
+      2,
+      3,
+      19
+    ],
+    "peak_coset": 1602,
+    "beta": "[0.0774513566188561725931340 +/- 2.34e-26]",
+    "required_upper_bound": "1/10",
+    "precision_bits": 96
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "nested": {
+    "weights": [
+      1,
+      4,
+      20,
+      2,
+      -27
+    ],
+    "p": 5,
+    "ascending": [
+      6615,
+      -37800,
+      94194,
+      -133976,
+      117900,
+      -60480,
+      15120
+    ],
+    "polygon": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "inertia": [
+      1,
+      2,
+      3
+    ]
+  },
+  "passports": [
+    {
+      "m": 0,
+      "p": 5,
+      "polygon": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "simple": 1,
+      "double": 0,
+      "initial": [
+        1,
+        2
+      ],
+      "correction": [],
+      "unmarked_colliding": [
+        1
+      ],
+      "marked_colliding": [
+        2
+      ],
+      "unmarked_discriminant_exponent": 0,
+      "marked_discriminant_exponent": 1
+    },
+    {
+      "m": 1,
+      "p": 7,
+      "polygon": [
+        [
+          0,
+          2
+        ],
+        [
+          3,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "simple": 3,
+      "double": 0,
+      "initial": [
+        2,
+        0,
+        0,
+        4
+      ],
+      "correction": [],
+      "unmarked_colliding": [
+        3
+      ],
+      "marked_colliding": [
+        3,
+        3
+      ],
+      "unmarked_discriminant_exponent": 2,
+      "marked_discriminant_exponent": 4
+    },
+    {
+      "m": 3,
+      "p": 11,
+      "polygon": [
+        [
+          0,
+          4
+        ],
+        [
+          10,
+          0
+        ],
+        [
+          25,
+          0
+        ]
+      ],
+      "simple": 10,
+      "double": 0,
+      "initial": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "correction": [],
+      "unmarked_colliding": [
+        5,
+        5
+      ],
+      "marked_colliding": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "unmarked_discriminant_exponent": 8,
+      "marked_discriminant_exponent": 16
+    },
+    {
+      "m": 4,
+      "p": 13,
+      "polygon": [
+        [
+          0,
+          5
+        ],
+        [
+          15,
+          0
+        ],
+        [
+          39,
+          0
+        ]
+      ],
+      "simple": 3,
+      "double": 6,
+      "initial": [
+        10,
+        0,
+        0,
+        1,
+        0,
+        0,
+        10,
+        0,
+        0,
+        6,
+        0,
+        0,
+        4,
+        0,
+        0,
+        11
+      ],
+      "correction": [
+        0,
+        10,
+        0,
+        0,
+        12,
+        0,
+        0,
+        8,
+        0,
+        0,
+        2,
+        0,
+        0,
+        6,
+        0,
+        0,
+        5
+      ],
+      "unmarked_colliding": [
+        3,
+        6,
+        6
+      ],
+      "marked_colliding": [
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "unmarked_discriminant_exponent": 12,
+      "marked_discriminant_exponent": 25
+    }
+  ]
+}

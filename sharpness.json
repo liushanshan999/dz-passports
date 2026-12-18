@@ -1,0 +1,548 @@
+{
+  "sympy": "1.14.0",
+  "flint": "0.9.0",
+  "resultant": "16*(m - 3)*(m - 2)*(m + 1)*(2*m + 1)**4",
+  "max_prime": 401,
+  "orders": 49,
+  "minors": 48,
+  "gcds": 2863,
+  "ranks": 439,
+  "six": [
+    {
+      "b": 2,
+      "z": 1,
+      "D": 1,
+      "aux": 0,
+      "main": 4
+    },
+    {
+      "b": 3,
+      "z": 2,
+      "D": 4,
+      "aux": 0,
+      "main": 36
+    },
+    {
+      "b": 4,
+      "z": 15,
+      "D": 36,
+      "aux": 0,
+      "main": 504
+    },
+    {
+      "b": 5,
+      "z": 60,
+      "D": 480,
+      "aux": 24,
+      "main": 9600
+    }
+  ],
+  "rows": [
+    {
+      "e": 4,
+      "char_zero": 0,
+      "primes": 76,
+      "ranks": 39,
+      "maximum": 0,
+      "equality_primes": []
+    },
+    {
+      "e": 6,
+      "char_zero": 2,
+      "primes": 75,
+      "ranks": 75,
+      "maximum": 2,
+      "equality_primes": [
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83,
+        89,
+        97,
+        101,
+        103,
+        107,
+        109,
+        113,
+        127,
+        131,
+        137,
+        139,
+        149,
+        151,
+        157,
+        163,
+        167,
+        173,
+        179,
+        181,
+        191,
+        193,
+        197,
+        199,
+        211,
+        223,
+        227,
+        229,
+        233,
+        239,
+        241,
+        251,
+        257,
+        263,
+        269,
+        271,
+        277,
+        281,
+        283,
+        293,
+        307,
+        311,
+        313,
+        317,
+        331,
+        337,
+        347,
+        349,
+        353,
+        359,
+        367,
+        373,
+        379,
+        383,
+        389,
+        397,
+        401
+      ]
+    },
+    {
+      "e": 8,
+      "char_zero": 0,
+      "primes": 74,
+      "ranks": 18,
+      "maximum": 3,
+      "equality_primes": [
+        17
+      ]
+    },
+    {
+      "e": 10,
+      "char_zero": 0,
+      "primes": 73,
+      "ranks": 20,
+      "maximum": 3,
+      "equality_primes": []
+    },
+    {
+      "e": 12,
+      "char_zero": 2,
+      "primes": 72,
+      "ranks": 19,
+      "maximum": 2,
+      "equality_primes": []
+    },
+    {
+      "e": 14,
+      "char_zero": 0,
+      "primes": 71,
+      "ranks": 13,
+      "maximum": 6,
+      "equality_primes": [
+        29
+      ]
+    },
+    {
+      "e": 16,
+      "char_zero": 0,
+      "primes": 70,
+      "ranks": 11,
+      "maximum": 3,
+      "equality_primes": []
+    },
+    {
+      "e": 18,
+      "char_zero": 2,
+      "primes": 70,
+      "ranks": 13,
+      "maximum": 8,
+      "equality_primes": [
+        37
+      ]
+    },
+    {
+      "e": 20,
+      "char_zero": 0,
+      "primes": 69,
+      "ranks": 9,
+      "maximum": 9,
+      "equality_primes": [
+        41
+      ]
+    },
+    {
+      "e": 22,
+      "char_zero": 0,
+      "primes": 68,
+      "ranks": 9,
+      "maximum": 6,
+      "equality_primes": []
+    },
+    {
+      "e": 24,
+      "char_zero": 2,
+      "primes": 68,
+      "ranks": 9,
+      "maximum": 8,
+      "equality_primes": []
+    },
+    {
+      "e": 26,
+      "char_zero": 0,
+      "primes": 67,
+      "ranks": 8,
+      "maximum": 12,
+      "equality_primes": [
+        53
+      ]
+    },
+    {
+      "e": 28,
+      "char_zero": 0,
+      "primes": 66,
+      "ranks": 7,
+      "maximum": 9,
+      "equality_primes": []
+    },
+    {
+      "e": 30,
+      "char_zero": 2,
+      "primes": 65,
+      "ranks": 10,
+      "maximum": 14,
+      "equality_primes": [
+        61
+      ]
+    },
+    {
+      "e": 32,
+      "char_zero": 0,
+      "primes": 64,
+      "ranks": 7,
+      "maximum": 12,
+      "equality_primes": []
+    },
+    {
+      "e": 34,
+      "char_zero": 0,
+      "primes": 64,
+      "ranks": 7,
+      "maximum": 12,
+      "equality_primes": []
+    },
+    {
+      "e": 36,
+      "char_zero": 2,
+      "primes": 63,
+      "ranks": 7,
+      "maximum": 17,
+      "equality_primes": [
+        73
+      ]
+    },
+    {
+      "e": 38,
+      "char_zero": 0,
+      "primes": 63,
+      "ranks": 5,
+      "maximum": 12,
+      "equality_primes": []
+    },
+    {
+      "e": 40,
+      "char_zero": 0,
+      "primes": 62,
+      "ranks": 6,
+      "maximum": 12,
+      "equality_primes": []
+    },
+    {
+      "e": 42,
+      "char_zero": 2,
+      "primes": 61,
+      "ranks": 7,
+      "maximum": 11,
+      "equality_primes": []
+    },
+    {
+      "e": 44,
+      "char_zero": 0,
+      "primes": 61,
+      "ranks": 6,
+      "maximum": 21,
+      "equality_primes": [
+        89
+      ]
+    },
+    {
+      "e": 46,
+      "char_zero": 0,
+      "primes": 60,
+      "ranks": 5,
+      "maximum": 12,
+      "equality_primes": []
+    },
+    {
+      "e": 48,
+      "char_zero": 2,
+      "primes": 59,
+      "ranks": 7,
+      "maximum": 23,
+      "equality_primes": [
+        97
+      ]
+    },
+    {
+      "e": 50,
+      "char_zero": 0,
+      "primes": 58,
+      "ranks": 7,
+      "maximum": 24,
+      "equality_primes": [
+        101
+      ]
+    },
+    {
+      "e": 52,
+      "char_zero": 0,
+      "primes": 58,
+      "ranks": 5,
+      "maximum": 15,
+      "equality_primes": []
+    },
+    {
+      "e": 54,
+      "char_zero": 2,
+      "primes": 57,
+      "ranks": 7,
+      "maximum": 26,
+      "equality_primes": [
+        109
+      ]
+    },
+    {
+      "e": 56,
+      "char_zero": 0,
+      "primes": 56,
+      "ranks": 6,
+      "maximum": 27,
+      "equality_primes": [
+        113
+      ]
+    },
+    {
+      "e": 58,
+      "char_zero": 0,
+      "primes": 56,
+      "ranks": 5,
+      "maximum": 9,
+      "equality_primes": []
+    },
+    {
+      "e": 60,
+      "char_zero": 2,
+      "primes": 55,
+      "ranks": 5,
+      "maximum": 20,
+      "equality_primes": []
+    },
+    {
+      "e": 62,
+      "char_zero": 0,
+      "primes": 55,
+      "ranks": 5,
+      "maximum": 6,
+      "equality_primes": []
+    },
+    {
+      "e": 64,
+      "char_zero": 0,
+      "primes": 55,
+      "ranks": 5,
+      "maximum": 18,
+      "equality_primes": []
+    },
+    {
+      "e": 66,
+      "char_zero": 2,
+      "primes": 54,
+      "ranks": 6,
+      "maximum": 20,
+      "equality_primes": []
+    },
+    {
+      "e": 68,
+      "char_zero": 0,
+      "primes": 53,
+      "ranks": 4,
+      "maximum": 33,
+      "equality_primes": [
+        137
+      ]
+    },
+    {
+      "e": 70,
+      "char_zero": 0,
+      "primes": 52,
+      "ranks": 5,
+      "maximum": 24,
+      "equality_primes": []
+    },
+    {
+      "e": 72,
+      "char_zero": 2,
+      "primes": 51,
+      "ranks": 3,
+      "maximum": 11,
+      "equality_primes": []
+    },
+    {
+      "e": 74,
+      "char_zero": 0,
+      "primes": 50,
+      "ranks": 5,
+      "maximum": 36,
+      "equality_primes": [
+        149
+      ]
+    },
+    {
+      "e": 76,
+      "char_zero": 0,
+      "primes": 49,
+      "ranks": 4,
+      "maximum": 27,
+      "equality_primes": []
+    },
+    {
+      "e": 78,
+      "char_zero": 2,
+      "primes": 49,
+      "ranks": 5,
+      "maximum": 38,
+      "equality_primes": [
+        157
+      ]
+    },
+    {
+      "e": 80,
+      "char_zero": 0,
+      "primes": 49,
+      "ranks": 5,
+      "maximum": 24,
+      "equality_primes": []
+    },
+    {
+      "e": 82,
+      "char_zero": 0,
+      "primes": 49,
+      "ranks": 3,
+      "maximum": 0,
+      "equality_primes": []
+    },
+    {
+      "e": 84,
+      "char_zero": 2,
+      "primes": 49,
+      "ranks": 4,
+      "maximum": 17,
+      "equality_primes": []
+    },
+    {
+      "e": 86,
+      "char_zero": 0,
+      "primes": 48,
+      "ranks": 4,
+      "maximum": 42,
+      "equality_primes": [
+        173
+      ]
+    },
+    {
+      "e": 88,
+      "char_zero": 0,
+      "primes": 47,
+      "ranks": 4,
+      "maximum": 15,
+      "equality_primes": []
+    },
+    {
+      "e": 90,
+      "char_zero": 2,
+      "primes": 47,
+      "ranks": 5,
+      "maximum": 44,
+      "equality_primes": [
+        181
+      ]
+    },
+    {
+      "e": 92,
+      "char_zero": 0,
+      "primes": 46,
+      "ranks": 4,
+      "maximum": 27,
+      "equality_primes": []
+    },
+    {
+      "e": 94,
+      "char_zero": 0,
+      "primes": 45,
+      "ranks": 4,
+      "maximum": 27,
+      "equality_primes": []
+    },
+    {
+      "e": 96,
+      "char_zero": 2,
+      "primes": 45,
+      "ranks": 4,
+      "maximum": 47,
+      "equality_primes": [
+        193
+      ]
+    },
+    {
+      "e": 98,
+      "char_zero": 0,
+      "primes": 45,
+      "ranks": 4,
+      "maximum": 48,
+      "equality_primes": [
+        197
+      ]
+    },
+    {
+      "e": 100,
+      "char_zero": 0,
+      "primes": 44,
+      "ranks": 4,
+      "maximum": 24,
+      "equality_primes": []
+    }
+  ]
+}
